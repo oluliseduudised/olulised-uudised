@@ -6,7 +6,7 @@
         {
           "category": "Majandus",
           "title": "Eesti majandus kasvas 3,2 protsenti",
-          "summary": "Statistikaameti täpsustatud andmetel kasvas Eesti sisemajanduse koguprodukt ehk SKP 2026. aasta kolmandas kvartalis aastaga 3,2 protsenti. Oktoobris oli amet pakkunud kasvuks 2,2 protsenti ning eelmise kvartaliga võrreldes kasvas majandus hooajalisi mõjusid arvestades 0,9 protsenti. Kasvu vedasid muu hulgas töötlev tööstus, veondus ning kutse-, teadus- ja tehnikaalane tegevus, kuid ehituse lisandväärtus vähenes 10,4 protsenti. Inimeste tarbimine kasvas aastaga 3,5 protsenti ja investeeringud 13,8 protsenti. Eesti Panga hinnangul aitas tarbimise kasvule kaasa tulumaksumuudatus ning investeeringuid suurendasid nii riik, kelle kulutused kasvasid kaitse toel, kui ka ettevõtted.",
+          "summary": "Statistikaameti täpsustatud andmetel kasvas Eesti sisemajanduse koguprodukt ehk SKP kolmandas kvartalis aastaga 3,2 protsenti, mitte esialgu hinnatud 2,2 protsenti. Kasvu toetasid muu hulgas töötlev tööstus ja veondus, kuid ehituse panus majandusse vähenes.",
           "why": "Majanduse aastakasv osutus esialgsest hinnangust kiiremaks, kuid tulemused on tegevusalati erinevad. Edaspidi tasub jälgida, kas investeeringute kasv jätkub ja kas ehituse langus pidurdub.",
           "sources": [
             {
@@ -27,7 +27,7 @@
         {
           "category": "Eesti",
           "title": "Eesti sulges viis maanteepiiripunkti Venemaaga",
-          "summary": "Eesti sulges 1. detsembril kell seitse hommikul viis Venemaa-suunalist maanteepiiripunkti: Narva-1, Narva-2, Koidula, Luhamaa ja Saatse. Nende kaudu ei saa üle piiri enam ei jalgsi ega sõidukiga, kuid otsus ei sulge raudteekaubavedu. Tegemist on valitsuse otsusega, mille järgi vaadatakse piirang kuue kuu pärast üle, mitte automaatse taasavamise tähtajaga. Siseministri sõnul ei kavanda valitsus üksikjuhtudeks erandeid ka neile, kelle pere- või elukorraldust sulgemine mõjutab. Kavandatavad nõustamiskeskused Narvas ja Setomaal peaksid aitama inimestel uues olukorras praktilisi lahendusi otsida. Nõustamiskeskuste avamine oli ülevaate ilmumise ajal alles plaanis.",
+          "summary": "Alates 1. detsembri hommikust ei saa viie Eesti ja Venemaa vahelise maanteepiiripunkti kaudu üle piiri ei jalgsi ega sõidukiga. Raudteekaubavedu see otsus ei peata. Valitsus vaatab piirangu kuue kuu pärast üle, kuid see ei tähenda punktide automaatset avamist.",
           "why": "Piiri sulgemine muudab kohalike elanike ja perede liikumisvõimalusi, samal ajal kui raudteekaubavedu jätkub. See tähendab, et mõju inimestele ja ettevõtetele on erinev ning piirangu ülevaatamisel tasub jälgida nii julgeolekuolukorda kui ka kohalikke tagajärgi.",
           "sources": [
             {
@@ -48,7 +48,7 @@
         {
           "category": "Eesti",
           "title": "Riigikogu valimised toimuvad 7. märtsil",
-          "summary": "President Ülle Madise kuulutas Tallinna Reaalkoolis välja korralised Riigikogu valimised. Valimispäev on 7. märtsil 2027, kuid enne seda saavad valijad hääletada ka 1.–6. märtsini kestval eelhääletusel. Valimiste väljakuulutamine ei muutnud Riigikohtu eelmisel nädalal tehtud otsust: telefoniga hääletamist ei korraldata, kuid arvutiga saab endiselt e-hääletada. President rõhutas kõnes, et parlamendi usaldusväärsust mõjutab muu hulgas see, kuidas saadikud omavahel arutavad. Erakondadel tuleb järgmisena esitada kandidaatide nimekirjad, mille põhjal selgub, kelle vahel saavad valijad oma ringkonnas valida. Valijate jaoks pole nimekirjad seega veel lõplikult selged.",
+          "summary": "President kuulutas välja korralised Riigikogu valimised 7. märtsiks 2027 ning eelhääletamine kestab 1.–6. märtsini. Riigikohtu otsuse tõttu telefoniga hääletada ei saa, kuid arvutis saab endiselt e-hääletada.",
           "why": "Riigikogu koosseis mõjutab valitsuse moodustamist, seadusi ja riigieelarve valikuid järgmiseks neljaks aastaks. Esimest korda valima mineval noorel tasub jälgida ka oma valimisringkonna kandidaate, sest üleriigilised lubadused ei näita alati kohalike kandidaatide seisukohti.",
           "sources": [
             {
@@ -69,7 +69,7 @@
         {
           "category": "Maailm",
           "title": "Üheksa riiki sõlmisid kaitsepanga asutamislepingu",
-          "summary": "Üheksa riiki kirjutasid Luksemburgis alla kaitse-, julgeoleku- ja kerksuspanga asutamislepingule. Asutajate hulgas on Läti ja Ukraina, kuid mitte Eesti; Leedu on väljendanud liitumissoovi, mis vajab veel riigisiseseid otsuseid. Panga mõte on anda pikaajalisi laene ja tagatisi investeeringuteks, millega riigid tugevdavad oma kaitsevõimet või valmistuvad kriisideks. Läti näeb uues pangas võimalust ka väiksematele kaitsetööstuse ettevõtetele, mitte ainult riikidele, kes suuri projekte tellivad. Praegu on sõlmitud asutamisleping; ettevõtete jaoks pole veel teada, millal rahastus avaneb ja millistele projektidele see tegelikult kättesaadavaks saab.",
+          "summary": "Luksemburgis allkirjastasid üheksa riiki uue panga asutamislepingu, et pakkuda pikaajalisi laene ja tagatisi kaitse ja kriisivalmiduse jaoks. Asutajate seas on Läti ja Ukraina, kuid mitte Eesti. Leedu on väljendanud soovi liituda.",
           "why": "Pank võib muuta kaitseprojektide rahastamise lihtsamaks, kuid laenud ja tagatised ei tähenda tasuta raha. Selle tegelik mõju selgub alles siis, kui on teada rahastuse tingimused ja esimesed toetatavad projektid.",
           "sources": [
             {
@@ -90,7 +90,7 @@
         {
           "category": "Maailm",
           "title": "Kiievis arutati Ukraina julgeolekutagatisi",
-          "summary": "Ukraina president Volodõmõr Zelenskõi kohtus 30. novembril Kiievis NATO ja Euroopa Liidu esindajatega, et rääkida sõjajärgsetest julgeolekutagatistest ja riigi ülesehitamisest. Julgeolekutagatised tähendavad siin partnerite võimalikke kohustusi, mis aitaksid pärast relvarahu uut rünnakut ära hoida. Zelenskõi sõnul muutusid kõnelused konkreetsemaks, kuid kokkulepet pole välja kuulutatud. Ka novembri algul Abu Dhabis peetud USA vahendatud kohtumine ei toonud neis küsimustes läbimurret. Samal ööl kahjustasid Venemaa rünnakud Ukraina valitsuse teatel energiataristut kuues piirkonnas. Kohtumisel oli lisaks julgeolekule teine küsimus, kuidas toetada sõjas kannatada saanud riigi taastamist.",
+          "summary": "Ukraina president kohtus Kiievis NATO ja Euroopa Liidu esindajatega, et rääkida Ukraina sõjajärgsest julgeolekust ja ülesehitamisest. Kokkulepet ei ole välja kuulutatud. Ukraina valitsuse teatel kahjustasid Venemaa rünnakud samal ööl energiataristut kuues piirkonnas.",
           "why": "Relvarahu ja julgeolekutagatised on eri asjad: esimene peataks lahingud, teine peaks aitama ära hoida uut rünnakut. Arutelude tegelik kaal sõltub sellest, milliseid konkreetseid kohustusi partnerid on valmis võtma.",
           "sources": [
             {
@@ -107,7 +107,7 @@
         {
           "category": "Maailm",
           "title": "Hispaania sotsialistide juht astus pärast valimiskaotust tagasi",
-          "summary": "Pedro Sánchez teatas pärast Hispaania valimiskaotust, et astub tagasi Hispaania sotsialistliku töölispartei ehk PSOE juhi kohalt ega võta vastu saadikukohta. Ta jätkab siiski ajutise peaministrina, kuni moodustatakse uus valitsus. Konservatiivsel Rahvaparteil ja parempoolsel Voxil on koos parlamendis enamus, kuid nad ei olnud veel koalitsioonilepet välja kuulutanud. Valimiste tulemus muutis seega nii valitsuse moodustamise väljavaateid kui ka olukorda sotsialistide endi seas. Seni valitsust juhtinud erakonnal tuleb leida uus juht, kes kujundaks erakonna rolli juhul, kui ta siirdub pärast valitsuse vahetust opositsiooni.",
+          "summary": "Pedro Sánchez teatas, et lahkub sotsialistliku partei PSOE juhi kohalt, kuid jätkab ajutise peaministrina kuni uue valitsuse moodustamiseni. Konservatiivsel Rahvaparteil ja Voxil on koos parlamendis enamus, kuid koalitsioonilepet pole välja kuulutatud.",
           "why": "Parlamendikohtade jaotus näitab, millistel erakondadel on võimalik valitsus kokku panna, kuid ei tähenda veel kokkulepet ühise programmi üle. Samal ajal mõjutab Sánchezi lahkumine seda, kuidas sotsialistid opositsioonis oma tegevust korraldavad.",
           "sources": [
             {
@@ -124,7 +124,7 @@
         {
           "category": "Eesti",
           "title": "Järvamaal ei klapi hilisem koolialgus bussigraafikuga",
-          "summary": "Järva, Paide ja Türi omavalitsusjuhid palusid riigil lubada Paide riigigümnaasiumil varem alustada või rahastada lisabusse. Osa õpilasi jõuab praeguse bussiga Paidesse juba kell 7.30 ja peab ootama tundide algust poolteist tundi. Sama buss viib linna ka töölkäijad, seega ei saa väljumist lihtsalt hilisemaks lükata. Kooli direktor eelistab hilisemat lisaliini: algus kell 8.30 lühendaks ootamist, kuid ei laseks õpilastel hiljem ärgata. Haridusministeerium peab koolitransporti omavalitsuste seniseks ülesandeks ega näe selleks praegu ette riigi lisaraha, mistõttu puudutab vaidlus korraga nii tunniplaani kui ka seda, kes bussisõidu eest maksab.",
+          "summary": "Osa Paide riigigümnaasiumi õpilasi jõuab praeguse bussiga linna kell 7.30 ja ootab tundide algust poolteist tundi. Järva, Paide ja Türi omavalitsusjuhid soovivad kas varasemat koolialgust või riigilt raha lisabussideks.",
           "why": "Juhtum näitab, et koolipäeva algusaeg ei sõltu ainult kooli otsusest, vaid ka ühistranspordi korraldusest ja rahastusest. Kui lisabussi ei tule, võib hilisem tundide algus maapiirkonna õpilaste jaoks tähendada ikkagi varast ärkamist ja pikka ootamist.",
           "sources": [
             {
@@ -137,7 +137,7 @@
         {
           "category": "Majandus",
           "title": "Nutitelefoni erakopeerimise tasu võib tõusta",
-          "summary": "Justiits- ja digiminister saatis valitsusse eelnõu, mis tõstaks nutitelefoni erakopeerimise tasu 3,50 eurolt 6 eurole. Tasu on mõeldud autoritele hüvitiseks selle eest, et inimesed tohivad teoseid isiklikuks kasutuseks kopeerida. Kavandatud jõustumisaeg oli 1. jaanuar, aga valitsus polnud tõusu veel kinnitanud. Autorite ühing pidas ettepanekut vastuvõetavaks, samas kui ettevõtjate esindajad soovisid enne summa tõstmist muuta kogu süsteemi ja leidsid, et etteteatamisaeg oli liiga lühike. Ka minister ise pidas senist süsteemi ebaõiglaseks, kuid valitsusele esitatud ettepanek käsitles esialgu tasumäära, mitte kogu erakopeerimise korra muutmist.",
+          "summary": "Valitsusele esitatud eelnõu tõstaks nutitelefoni erakopeerimise tasu 3,50 eurolt 6 eurole. Tasu hüvitab autoritele teoste isiklikuks kasutuseks kopeerimist. Tõusu pole veel kinnitatud.",
           "why": "Ettepanek puudutab korraga telefoniostjaid ja autoreid, kellele tasu kaudu hüvitist makstakse. Vaidluse keskmes on ka küsimus, kas praegune seadmete ostuga seotud tasusüsteem jagab kulud õiglaselt.",
           "sources": [
             {
