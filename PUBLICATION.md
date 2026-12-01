@@ -1,5 +1,17 @@
 # Avaldamise leping
-Dot muudab pärast portaali käivitamist ainult news/reports.json faili. Loe värske fail enne muutmist. Lisa või asenda sama kuupäeva raport, säilita kõik teised raportid. Kuupäev YYYY-MM-DD Eesti aja järgi. Struktuur: {"reports":[{"date":"YYYY-MM-DD","stories":[{"category":"Eesti","title":"Pealkiri","summary":"2–3 lauset","why":"1 lause","sources":[{"name":"Allika nimi","url":"https://..."}]}]}]}. Lubatud kategooriad: Eesti, Maailm, Majandus, Muu. Kasuta ainult kontrollitud allikaid ja avaldamiseks mõeldud kokkuvõtteid. Ära lisa isikuandmeid, võtmeid ega artiklite täistekste. Valideeri JSON enne commit'i. Testi esialgu ainult website-v1 harus. Main-haru muutmiseks on vaja eraldi luba.
 
-## Versioon 2 (arendusharu)
-Uutel lugudel summary 4–6 lauset, siht 80–120 sõna; why 2–4 sisulist lauset tagajärgedest, põhjuslikest seostest ja kontekstist, mitte pealkirja kordus. Lisa detail (string, lõigud eraldatud kahe reavahetusega): sama uudise põhjalik ülevaade, mis saadetakse omanikule, ainult avaldamiseks sobiv sisu. Säilita allikad. Vanad lood ilma detail-väljata jäävad toimima. Ära aktiveeri uut formaati ajastatud töös enne omaniku luba ja avaliku koodi uuendamist.
+Dot muudab pärast portaali käivitamist ainult `news/reports.json` faili avaldamisharus `website-v1`. Loe alati värskeim fail enne muutmist. Lisa uus kuupäevastatud raport või uuenda sama päeva olemasolevat, säilitades kõik teised päevad. Kuupäev kasuta vormingus `YYYY-MM-DD` Eesti aja järgi.
+
+Iga loo andmeväljad:
+- `category`: Eesti, Maailm, Majandus või Muu.
+- `title`: selge ja informatiivne pealkiri.
+- `summary`: lühike sissejuhatus, tavaliselt 2–3 lauset. Ära venita seda kunstlikult.
+- `why`: „Miks see oluline on?“ selgitus, tavaliselt 2–3 sisulist lauset. Selgita tegelikke mõjusid, põhjuslikke seoseid, osapooli või seda, mida edaspidi jälgida; ära korda pealkirja.
+- `detail`: pikem sisuline ülevaade, mis avaneb uudise juurest. Lisa vajalik taust, olulised faktid ja analüüs. See peab andma lugejale lühikokkuvõttest märgatavalt rohkem väärtust.
+- `sources`: kontrollitud allikate nimed ja URL-id.
+
+Portaalis on eraldi „Mis see leht on?“ vaade. Selle sisu on staatiline ning Dot ei muuda seda.
+
+Kasuta ainult kontrollitud fakte ja asjakohaseid allikaviiteid. Erista fakte prognoosidest. Ära avalda tasuliste artiklite täistekste, privaatset teavet, paroole ega ligipääsuvõtmeid. Valideeri JSON enne commit'i.
+
+Enne iga avaldamist kontrolli, et varasem arhiiv säilib. Tee commit ja push ainult harusse `website-v1` ning muuda ainult `news/reports.json`. Ära muuda kujundusfaile, avalehe teksti ega teisi harusid ilma omaniku selgesõnalise loata.
