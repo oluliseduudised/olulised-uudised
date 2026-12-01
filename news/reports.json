@@ -1,1 +1,145 @@
-{"reports":[]}
+{
+  "reports": [
+    {
+      "date": "2026-12-01",
+      "stories": [
+        {
+          "category": "Majandus",
+          "title": "Eesti majandus kasvas 3,2 protsenti",
+          "summary": "Statistikaameti täpsustatud andmetel kasvas Eesti sisemajanduse koguprodukt ehk SKP kolmandas kvartalis aastaga 3,2 protsenti, mitte esialgu hinnatud 2,2 protsenti. Kasvu toetasid muu hulgas töötlev tööstus ja veondus, kuid ehituse panus majandusse vähenes.",
+          "why": "Majandus tervikuna kasvas oodatust kiiremini, kuid ehituse näide näitab, et kõik valdkonnad ei paranenud korraga.",
+          "sources": [
+            {
+              "name": "Statistikaamet",
+              "url": "https://www.stat.ee/et/uudised/majandus-kasvas-kolmandas-kvartalis-32"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610210803/eesti-majandus-kasvas-kolmandas-kvartalis-3-2-protsenti"
+            },
+            {
+              "name": "Eesti Pank",
+              "url": "https://www.eestipank.ee/press/eesti-majandus-kasvab-laiapohjaliselt-30112026"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Eesti sulges viis maanteepiiripunkti Venemaaga",
+          "summary": "Alates 1. detsembri hommikust ei saa viie Eesti ja Venemaa vahelise maanteepiiripunkti kaudu üle piiri ei jalgsi ega sõidukiga. Raudteekaubavedu see otsus ei peata. Valitsus vaatab piirangu kuue kuu pärast üle, kuid see ei tähenda punktide automaatset avamist.",
+          "why": "Sulgemine muudab üle piiri liikuvate inimeste, sealhulgas mõlemal pool piiri elavate perede, igapäevaelu.",
+          "sources": [
+            {
+              "name": "Valitsuse korraldus",
+              "url": "https://www.riigiteataja.ee/akt/321112026003"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610210863/galerii-narva-piiripunkti-viimasel-toopaeval-nappis-piiriuletajaid"
+            },
+            {
+              "name": "ERR",
+              "url": "https://news.err.ee/1610211259/interior-minister-eastern-border-closure-will-not-allow-exceptions"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Riigikogu valimised toimuvad 7. märtsil",
+          "summary": "President kuulutas välja korralised Riigikogu valimised 7. märtsiks 2027 ning eelhääletamine kestab 1.–6. märtsini. Riigikohtu otsuse tõttu telefoniga hääletada ei saa, kuid arvutis saab endiselt e-hääletada.",
+          "why": "Valimistel otsustavad valijad, kes hakkavad järgmises Riigikogu koosseisus seadusi vastu võtma.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610210968/galerii-ja-video-president-kuulutas-valja-riigikogu-valimised"
+            },
+            {
+              "name": "Presidendi kantselei",
+              "url": "https://president.ee/uudised/president-madise-riigikogu-valimiste-valjakuulutamisel-usaldus-ja-usaldusvaarsus-vajavad-0"
+            },
+            {
+              "name": "Riigikohus",
+              "url": "https://www.riigikohus.ee/et/uudised/riigikohus-tuhistas-otsuse-mobiilhaaletuse-korraldamiseks"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Üheksa riiki sõlmisid kaitsepanga asutamislepingu",
+          "summary": "Luksemburgis allkirjastasid üheksa riiki uue panga asutamislepingu, et pakkuda pikaajalisi laene ja tagatisi kaitse ja kriisivalmiduse jaoks. Asutajate seas on Läti ja Ukraina, kuid mitte Eesti. Leedu on väljendanud soovi liituda.",
+          "why": "Uus pank võib aidata riikidel rahastada suuri kaitseprojekte, kuid pole veel selge, millal ja millised projektid raha saavad.",
+          "sources": [
+            {
+              "name": "Läti rahandusministeerium",
+              "url": "https://www.fm.gov.lv/en/article/latvia-joins-international-partners-establish-new-defence-and-security-bank"
+            },
+            {
+              "name": "Luksemburgi valitsus",
+              "url": "https://gouvernement.lu/en/actualites/toutes_actualites/discours/2026/11-novembre/30-speech-pm-dsrb.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.investing.com/news/economy-news/global-defence-bank-launched-as-other-nations-given-extra-time-to-join-5056390"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Kiievis arutati Ukraina julgeolekutagatisi",
+          "summary": "Ukraina president kohtus Kiievis NATO ja Euroopa Liidu esindajatega, et rääkida Ukraina sõjajärgsest julgeolekust ja ülesehitamisest. Kokkulepet ei ole välja kuulutatud. Ukraina valitsuse teatel kahjustasid Venemaa rünnakud samal ööl energiataristut kuues piirkonnas.",
+          "why": "Julgeolekutagatiste eesmärk on vähendada ohtu, et Venemaa pärast võimalikku relvarahu uuesti ründab.",
+          "sources": [
+            {
+              "name": "Ukraina presidendi kantselei",
+              "url": "https://www.president.gov.ua/en/news/prezident-obgovoriv-z-aleksusom-grinkevichem-i-zovnishnopoli-107577"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Hispaania sotsialistide juht astus pärast valimiskaotust tagasi",
+          "summary": "Pedro Sánchez teatas, et lahkub sotsialistliku partei PSOE juhi kohalt, kuid jätkab ajutise peaministrina kuni uue valitsuse moodustamiseni. Konservatiivsel Rahvaparteil ja Voxil on koos parlamendis enamus, kuid koalitsioonilepet pole välja kuulutatud.",
+          "why": "Valimistulemus üksi ei määra veel järgmise valitsuse koosseisu, sest erakonnad peavad kokku leppima, kes ja kuidas valitseb.",
+          "sources": [
+            {
+              "name": "EFE",
+              "url": "https://efe.com/espana/2026-11-30/pedro-sanchez-dimision-secretario-general-psoe/"
+            },
+            {
+              "name": "El País",
+              "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Järvamaal ei klapi hilisem koolialgus bussigraafikuga",
+          "summary": "Osa Paide riigigümnaasiumi õpilasi jõuab praeguse bussiga linna kell 7.30 ja ootab tundide algust poolteist tundi. Järva, Paide ja Türi omavalitsusjuhid soovivad kas varasemat koolialgust või riigilt raha lisabussideks.",
+          "why": "Kui bussiajad ei muutu, ei saa osa õpilasi hilisemast koolialgusest hoolimata kauem magada.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610211124/jarvamaa-omavalitsusjuhid-nouavad-riigilt-et-koolipaev-algaks-taas-varem"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Nutitelefoni erakopeerimise tasu võib tõusta",
+          "summary": "Valitsusele esitatud eelnõu tõstaks nutitelefoni erakopeerimise tasu 3,50 eurolt 6 eurole. Tasu hüvitab autoritele teoste isiklikuks kasutuseks kopeerimist. Tõusu pole veel kinnitatud.",
+          "why": "Ettepanek puudutab nii telefoniostjaid kui ka autoreid, kellele selle tasu kaudu hüvitist makstakse.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610211709/pakosta-saatis-valitsusse-erakopeerimise-tasu-tousu-mida-ta-ise-ei-toeta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
