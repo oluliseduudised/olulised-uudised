@@ -17,6 +17,8 @@ jobs:
           mkdir -p preview/news
           cp index.html app.js style.css preview/
           cp news/*.json preview/news/
+      - name: Kontrolli eelvaadet ja uudiste uuenemist
+        run: python3 scripts/check_preview.py preview
       - uses: actions/upload-artifact@v4
         with:
           name: uudisteportaali-eelvaade
