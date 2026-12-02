@@ -306,7 +306,7 @@ async function loadVisitCounter() {
   const footer = $("visit-count");
   const site = footer?.dataset.goatcounterSite;
   if (!site || !/^[a-z0-9][a-z0-9-]*$/.test(site)) return;
-  if (location.origin !== "https://oluliseduudised.ee") return;
+  if (location.protocol !== "https:" || !["oluliseduudised.ee", "www.oluliseduudised.ee"].includes(location.hostname)) return;
 
   const base = "https://" + site + ".goatcounter.com";
   const tracker = document.createElement("script");
@@ -317,16 +317,20 @@ async function loadVisitCounter() {
   document.head.append(tracker);
 
   try {
-    const response = await fetch(base + "/counter/TOTAL.json?start=month", {credentials: "omit"});
-    if (!response.ok) return;
+    const start = new Date();
+    start.setDate(start.getDate() - 29);
+    const startDate = [start.getFullYear(), String(start.getMonth() + 1).padStart(2, "0"), String(start.getDate()).padStart(2, "0")].join("-");
+    const response = await fetch(base + "/counter/TOTAL.json?start=" + startDate, {credentials: "omit"});
+    if (!response.ok) throw new Error("GoatCounter counter request failed");
     const {count} = await response.json();
-    if (typeof count !== "string" || !/^\d+(?:[.,'’\s]\d{3})*$/.test(count)) return;
+    if (typeof count !== "string" || !/^\d+(?:[.,'’\s]\d{3})*$/.test(count)) throw new Error("Unexpected GoatCounter counter response");
     const total = Number(count.replace(/\D/g, ""));
-    if (!Number.isSafeInteger(total)) return;
+    if (!Number.isSafeInteger(total)) throw new Error("Invalid GoatCounter counter value");
     footer.textContent = "Viimase 30 päeva lehevaatamised · " + total.toLocaleString("et-EE");
     footer.hidden = false;
   } catch {
-    // Reading the news works even when the counter is unavailable.
+    footer.textContent = "Viimase 30 päeva külastatavuse andmed pole praegu saadaval.";
+    footer.hidden = false;
   }
 }
 loadVisitCounter();
