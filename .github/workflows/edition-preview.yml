@@ -1,0 +1,25 @@
+name: Koosta uudisteportaali eelvaade
+on:
+  push:
+    branches: [redesign-december]
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 scripts/prepare_editions.py
+      - name: Paki eelvaade
+        run: |
+          mkdir -p preview/news
+          cp index.html app.js style.css preview/
+          cp -R news/*.json news/days preview/news/
+      - name: Kontrolli eelvaadet ja uudiste uuenemist
+        run: python3 scripts/check_preview.py preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uudisteportaali-eelvaade
+          path: preview/

@@ -1,21 +1,32 @@
 <!doctype html>
 <html lang="et">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Olulised uudised – gümnaasiumiõpilastele mõeldud igapäevane uudisteülevaade."><title>Olulised uudised</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
-<body>
-<header><div class="wrap"><span class="eyebrow">UUDISTEKOOL</span><h1>Olulised uudised</h1><p>Mõista maailma, mitte ainult pealkirju.</p></div></header>
-<main class="wrap">
-<nav class="tabs" aria-label="Veebilehe osad"><button id="tab-news" class="tab active" type="button" aria-pressed="true">Uudised</button><button id="tab-about" class="tab" type="button" aria-pressed="false">Mis see leht on?</button></nav>
-<div id="news-view">
-<section class="intro"><h2>Päeva ülevaade</h2><p>Olulisemad sündmused lühidalt. Loe, mõista ja uuri edasi.</p><p id="status" role="status">Laadimine…</p></section>
-<div class="controls"><label>Kuupäev<select id="day"></select></label><label>Teema<select id="category"><option value="">Kõik teemad</option><option>Eesti</option><option>Maailm</option><option>Majandus</option><option>Muu</option></select></label><label>Otsi arhiivist<input id="search" type="search" placeholder="Märksõna"></label></div>
-<section id="stories" aria-label="Uudised"></section><noscript>Uudiste kuvamiseks luba JavaScript.</noscript>
-</div>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Päeva uudised ja nende tähendus gümnaasiumiõpilasele.">
+<title>Olulised uudised</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body><a class="skip" href="#main">Liigu sisu juurde</a>
+<header><div class="brand">Olulised uudised<span aria-hidden="true">.</span></div>
+<nav aria-label="Väljaande osad"><button data-page="day" aria-current="page">Päevauudised</button><button data-page="weeks">Nädala kokkuvõte</button><button data-page="archive">Arhiiv</button></nav></header>
+<main id="main" tabindex="-1">
+<section id="day-view"><div class="edition"><h1 id="date">Päevauudised</h1><span id="count"></span></div>
+<div id="strip" class="grid" role="group" aria-label="Valitud nädal"></div><div id="stories"></div></section>
+<section id="archive-view" hidden><h1>Arhiiv</h1>
+<nav aria-label="Arhiivi osad"><button id="days-tab" aria-pressed="true">Päevauudised</button><button id="weeks-tab" aria-pressed="false">Nädalakokkuvõtted</button></nav>
+<div id="archive-days"><label>Kuu<select id="month"></select></label><div id="calendar" class="grid calendar" aria-label="Vali avaldatud päev"></div>
+<h2>Otsi kõigist päevauudistest</h2><div class="filters"><label>Märksõna<input type="search" id="search"></label><label>Teema<select id="category"><option value="">Kõik teemad</option><option>Eesti</option><option>Maailm</option><option>Majandus</option><option>Muu</option></select></label></div><p id="search-status" role="status"></p><div id="results"></div><button id="more-results" hidden>Näita rohkem</button></div><div id="archive-weeks" hidden></div></section>
+<section id="weeks-view" hidden><h1>Nädala kokkuvõte</h1><div id="weekly"></div></section>
 <section id="about-view" class="about" hidden>
-<h2>Mis see leht on?</h2>
+<h1>Mis leht see on?</h1>
+<details name="about-section" id="intro" open><summary>Tutvustus</summary>
 <p>Paljud noored puutuvad uudistega kokku peamiselt sotsiaalmeedias. Näiteks TikToki voog valib küll kasutaja huvide järgi sisu, kuid sinna satub läbisegi väga erinevaid teemasid ja juhuslikke killukesi. Nii võib jääda mulje, et maailmas toimuvaga ollakse kursis, kuigi tegelikult kujuneb pilt sellest, mida algoritm parasjagu ette annab. Samal ajal ei jõua ega peagi üks inimene kõike ümbritsevat jälgima.</p>
 <p>Eestis on väga tänuväärne, et ERR pakub tasuta uudiseid ning ka Postimees võimaldab noortel osa sisust tasuta lugeda. Ometi näitab koolikogemus, et isegi uudisteportaali avamisest ja pealkirjade läbi sirvimisest jääb sageli puudu. Ühiskonnaõpetuse tundides palutakse õpilastel tihti uudiseid jälgida, kuid ülesande juurde ei anta alati sobivat tööriista, mis aitaks olulise valiku juurde jõuda.</p>
 <p>„Olulised uudised“ ongi loodud noorele abiks: siit leiab valiku sündmustest, millel võiks olla ühiskondlik, poliitiline või majanduslik tähendus, koos lühikese selgituse ja võimalusega teemasse süveneda. See valik on paratamatult subjektiivne ega hõlma kaugeltki kõike, mis maailmas toimub. Eesmärk ei ole asendada ERR-i, Postimeest ega teisi päris uudisteväljaandeid, vaid olla hüppelauaks – esimene samm, mis aitab uudiste jälgimise harjumust kujundada ja tekitab soovi ise edasi lugeda.</p>
 <p class="about-note">Kasuta seda lehte alguspunktina. Kui mõni teema kõnetab, ava allikalingid ja loe edasi algsest uudisteväljaandest.</p>
+</details>
+<details name="about-section" id="technical"><summary>Tehnilised andmed</summary><p>Täiendamisel.</p></details>
 </section>
-</main><footer class="wrap">AI abil koostatud hariduslik ülevaade. Kontrolli infot originaalallikatest.</footer>
+<p id="status" role="status">Uudiste laadimine…</p><noscript>Uudiste lugemiseks luba JavaScript.</noscript>
+</main><footer><button data-page="about">Mis leht see on?</button><p>TI abil koostatud hariduslik ülevaade. Kontrolli infot originaalallikatest.</p><small id="visit-count" data-goatcounter-site="oluliseduudised" hidden></small></footer>
 </body></html>

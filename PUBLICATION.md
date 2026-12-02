@@ -15,3 +15,15 @@ Portaalis on eraldi „Mis see leht on?“ vaade. Selle sisu on staatiline ning 
 Kasuta ainult kontrollitud fakte ja asjakohaseid allikaviiteid. Erista fakte prognoosidest. Ära avalda tasuliste artiklite täistekste, privaatset teavet, paroole ega ligipääsuvõtmeid. Valideeri JSON enne commit'i.
 
 Enne iga avaldamist kontrolli, et varasem arhiiv säilib. Tee commit ja push ainult harusse `website-v1` ning muuda ainult `news/reports.json`. Ära muuda kujundusfaile, avalehe teksti ega teisi harusid ilma omaniku selgesõnalise loata.
+
+## Nädalakokkuvõte
+
+Alates 7. detsembrist 2026 lisa lõppenud nädala kokkuvõte samas harus
+`website-v1` faili `news/reports.json` põhitasandi loendisse `weeks`.
+Esimene sobiv nädal on 30. november – 6. detsember. Koosta kokkuvõte alles
+siis, kui Eesti aja järgi on alanud uus nädal ja kõigi seitsme kuupäeva kohta
+on vähemalt ühe uudisega raport. Puuduva päeva korral kontrolli järgmisel
+käivitusel uuesti. Säilita nii päevad kui teised nädalakirjed.
+Nädalakirjel on esmaspäeva `date`, sisuline `title` ja samas vormingus
+`stories` nagu päevauudistel. Lisa sama nädal ühe korra.
+GitHub koostab ja avaldab lehe kuvamiseks vajalikud failid automaatselt.

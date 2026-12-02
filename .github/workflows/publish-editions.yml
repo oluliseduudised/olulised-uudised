@@ -1,0 +1,38 @@
+name: Uuenda avaliku portaali uudiseid
+on:
+  push:
+    branches: [website-v1]
+    paths:
+      - news/reports.json
+      - scripts/prepare_editions.py
+      - .github/workflows/publish-editions.yml
+
+concurrency:
+  group: website-v1-editions
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: website-v1
+      - name: Koosta ja kontrolli päevad, nädalad ja otsing
+        run: |
+          python3 scripts/prepare_editions.py
+          python3 scripts/check_preview.py .
+      - name: Salvesta koostatud uudistefailid
+        run: |
+          git add -- news/current.json news/dates.json news/days news/search.json news/latest-week.json news/weeks.json
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Uuenda portaali uudistevaateid"
+            git push origin HEAD:website-v1
+          fi
+      - name: Käivita domeeni avaldamine
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
