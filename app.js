@@ -8,6 +8,7 @@ const format = (key, options = {day:"numeric",month:"long",year:"numeric"}) =>
   toDate(key).toLocaleDateString("et-EE", {...options,timeZone:"UTC"});
 const weekday = day => (day.getUTCDay()+6)%7;
 let latest;
+let archiveDates = new Set();
 function el(tag, text, cls) {
   const item = document.createElement(tag);
   if (text) item.textContent = text;
@@ -60,12 +61,25 @@ function dayButton(day, selected, strip) {
   const key = iso(day);
   const button = el("button",String(day.getUTCDate()));
   button.setAttribute("aria-label",format(key));
-  button.disabled = !reports.has(key);
+  button.disabled = !reports.has(key) && !archiveDates.has(key);
   if (strip) {
     button.prepend(el("span",letters[weekday(day)]));
     button.setAttribute("aria-pressed",String(key===selected));
   }
-  button.onclick = () => {
+  button.onclick = async () => {
+    const visit = ++navigation;
+    cancelSearch();
+    try {
+      if (!reports.has(key)) {
+        $("status").textContent = "Laadin valitud päeva…";
+        addDays([await feed("days/"+key)]);
+      }
+    } catch {
+      if (visit === navigation) $("status").textContent = "Päeva laadimine ebaõnnestus. Vali päev uuesti.";
+      return;
+    }
+    if (visit !== navigation) return;
+    $("status").textContent = "";
     showDay(key);
     const target = strip ? $("strip").querySelector('[aria-pressed=true]') : $("date");
     target.focus();
@@ -100,19 +114,78 @@ function calendar() {
     cursor.setUTCDate(cursor.getUTCDate()+1);
   }
 }
-function search() {
-  const box = $("results");
+const pageSize = 20;
+let searchTimer;
+let searchVersion = 0;
+let matches = [];
+let shown = 0;
+
+function cancelSearch() {
+  clearTimeout(searchTimer);
+  searchVersion++;
+}
+
+function appendMatches() {
+  const end = Math.min(shown + pageSize, matches.length);
+  const items = document.createDocumentFragment();
+  for (const {day, index, title, category} of matches.slice(shown, end)) {
+    const entry = el("details");
+    const label = el("summary", title);
+    label.prepend(el("span", format(day)+" · "+category, "result-meta"));
+    entry.append(label);
+    entry.ontoggle = async () => {
+      if (!entry.open || entry.childElementCount > 1) return;
+      const body = el("div", "Laadin lugu…");
+      entry.append(body);
+      try {
+        const report = await feed("days/"+day);
+        const item = report.stories[index];
+        if (item?.title !== title) throw Error();
+        const article = story(item);
+        article.querySelector(".tag").remove();
+        article.querySelector(".headline").remove();
+        body.replaceChildren(article);
+      } catch {
+        body.textContent = "Loo laadimine ebaõnnestus. Sulge ja ava lugu uuesti.";
+        entry.addEventListener("toggle", () => body.remove(), {once:true});
+      }
+    };
+    items.append(entry);
+  }
+  $("results").append(items);
+  shown = end;
+  $("more-results").hidden = shown >= matches.length;
+}
+
+function scheduleSearch() {
+  cancelSearch();
+  const version = searchVersion;
   const query = $("search").value.trim().toLocaleLowerCase("et");
   const category = $("category").value;
-  box.replaceChildren();
+  $("more-results").hidden = true;
+  $("results").replaceChildren();
+  $("search-status").textContent = "";
   if (!query && !category) return;
-  for (const [day,items] of reports) {
-    const matches = items.filter(s=>(!category || s.category===category) &&
-      [s.title,s.summary,s.why,s.detail,s.category,...(Array.isArray(s.sources)?s.sources.map(x=>x?.name):[])]
-        .join(" ").toLocaleLowerCase("et").includes(query));
-    if (matches.length) box.append(el("h2",format(day)),...matches.map(story));
-  }
-  if (!box.childElementCount) box.textContent = "Sobivaid uudiseid ei leitud.";
+  $("search-status").textContent = "Otsin kogu arhiivist…";
+  searchTimer = setTimeout(async () => {
+    try {
+      const days = await feed("search");
+      if (version !== searchVersion) return;
+      matches = [];
+      shown = 0;
+      for (const [day, entries] of days) {
+        for (const [index, title, topic, text] of entries) {
+          if (category && topic !== category) continue;
+          if (query && !(title+" "+topic).toLocaleLowerCase("et").includes(query) && !text.includes(query)) continue;
+          matches.push({day, index, title, category:topic});
+        }
+      }
+      $("search-status").textContent = matches.length ? "Leitud lugusid: "+matches.length : "Sobivaid uudiseid ei leitud.";
+      appendMatches();
+    } catch {
+      if (version === searchVersion) $("search-status").textContent = "Otsingut ei saanud laadida. Proovi uuesti.";
+    }
+  }, 200);
 }
 const feeds = new Map();
 const offline = $("edition-data") ? JSON.parse($("edition-data").textContent) : null;
@@ -149,6 +222,7 @@ function weekBody(week) {
 let navigation = 0;
 async function navigate(page, weeklyArchive = false, weekDate = null) {
   const visit = ++navigation;
+  cancelSearch();
   display(page);
   $("status").textContent = "";
   if (visit > 1) {
@@ -159,6 +233,7 @@ async function navigate(page, weeklyArchive = false, weekDate = null) {
   }
   if (page === "about") return;
   if (page === "archive") {
+    if (!weeklyArchive) scheduleSearch();
     $("archive-weeks").hidden = !weeklyArchive;
     $("archive-days").hidden = weeklyArchive;
     $("weeks-tab").setAttribute("aria-pressed",String(weeklyArchive));
@@ -204,15 +279,14 @@ async function navigate(page, weeklyArchive = false, weekDate = null) {
       }
       if (!weeks.length) box.textContent = "Avaldatud nädalakokkuvõtteid veel pole.";
     } else {
-      const data = await feed("reports");
+      const dates = await feed("dates");
       if (visit !== navigation) return;
-      addDays(data.reports);
+      archiveDates = new Set(dates);
       if (!$("month").options.length) {
-        const months = [...new Set([...reports.keys()].map(key=>key.slice(0,7)))].sort().reverse();
+        const months = [...new Set(dates.map(key=>key.slice(0,7)))].sort().reverse();
         for (const month of months) $("month").add(new Option(format(month+"-01",{month:"long",year:"numeric"}),month));
       }
       if ($("month").value) calendar();
-      search();
     }
     $("status").textContent = "";
   } catch {
@@ -223,8 +297,9 @@ for (const button of document.querySelectorAll("[data-page]")) button.onclick = 
 $("weeks-tab").onclick = () => navigate("archive",true);
 $("days-tab").onclick = () => navigate("archive");
 $("month").onchange = calendar;
-$("search").oninput = search;
-$("category").onchange = search;
+$("search").oninput = scheduleSearch;
+$("category").onchange = scheduleSearch;
+$("more-results").onclick = appendMatches;
 navigate("day");
 
 async function loadVisitCounter() {

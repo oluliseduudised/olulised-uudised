@@ -26,9 +26,27 @@ def check_current(news):
     assert read(news / "current.json") == expected
 
 
+def check_archive(news):
+    days = sorted(read(news / "reports.json")["reports"],
+                  key=lambda day: day["date"], reverse=True)
+    dates = [day["date"] for day in days]
+    assert read(news / "dates.json") == dates
+    search_days = read(news / "search.json")
+    assert [day for day, entries in search_days] == dates
+    for report, (_, entries) in zip(days, search_days):
+        assert read(news / "days" / (report["date"] + ".json")) == report
+        expected = [(i, s) for i, s in enumerate(report["stories"])
+                    if isinstance(s, dict) and s.get("title")]
+        assert len(entries) == len(expected)
+        for (index, title, topic, text), (i, story) in zip(entries, expected):
+            assert (index, title, topic) == (i, story["title"], story.get("category", ""))
+            assert (story.get("detail") or "").lower() in text
+
+
 for name in ("index.html", "style.css", "app.js", "news/reports.json"):
     assert (preview / name).read_bytes() == (root / name).read_bytes(), name
 check_current(preview / "news")
+check_archive(preview / "news")
 print("Packaged preview matches the publication source.")
 
 with tempfile.TemporaryDirectory() as work:
@@ -53,5 +71,6 @@ with tempfile.TemporaryDirectory() as work:
         assert read(path) == source
         assert read(path)["reports"][:-1] == archive
         check_current(news)
+        check_archive(news)
         assert read(news / "current.json")[0] == new_report
         print(f"{next_day}: {title} OK")
