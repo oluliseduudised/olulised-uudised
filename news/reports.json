@@ -1,6 +1,156 @@
 {
   "reports": [
     {
+      "date": "2026-12-02",
+      "stories": [
+        {
+          "category": "Eesti",
+          "title": "Õiguskantsler kritiseerib idapiiri sulgemise ulatust",
+          "summary": "Õiguskantsleri asetäitja leidis, et Eesti–Vene maanteepiiri sulgemine piirab Eesti kodanike õigusi ülemäära. Riigikantselei vastas, et otsus tugines konkreetsetele ohuhinnangutele ja teised Eestisse sisenemise võimalused jäävad alles.",
+          "why": "Vaidlus käib selle üle, kas julgeolekueesmärki saaks saavutada ka väiksema piiranguga. See puudutab otseselt inimesi, kes peavad jõudma Eestisse kiiresti või kellel pole võimalik kasutada kallimat ja pikemat teekonda.",
+          "detail": "Õiguskantsleri hinnangus toodi 1. detsembril välja kaks konkreetset lünka: korraldus ei näe ette humanitaarerandeid ning sellel puudub kindel lõpptähtaeg. Kuue kuu järel ülevaatamine ei ole sama mis piirangu lõppemine. Näiteks ei anna korraldus eraldi võimalust piiri ületada isegi siis, kui inimene peab külastama raskelt haiget lähedast.\n\nRiigikantselei sõnul ei vähendanud varasemad, leebemad meetmed riske piisavalt ning hinnang põhines politsei- ja piirivalveameti ning julgeolekuasutuste teabel. Kantselei rõhutas, et õigus Eestisse naasta ei tähenda õigust kasutada kindlat piiripunkti. Õiguskantsleri seisukoht ise korraldust ei tühista: järgmine sisuline muutus oleks valitsuse otsus piirangut muuta või vaidlus halduskohtus.",
+          "sources": [
+            {
+              "name": "Õiguskantsler",
+              "url": "https://www.oiguskantsler.ee/seisukohad-ja-algatused/uudised/piiripunktide-sulgemine-riivab-ulemaaraselt-eesti-kodanike"
+            },
+            {
+              "name": "ERR: Riigikantselei vastus",
+              "url": "https://www.err.ee/1610212423/riigikantselei-oiguskantslerile-vene-piiri-sulgemine-lahtus-konkreetsest-ohuhinnangust"
+            },
+            {
+              "name": "Valitsuse korraldus",
+              "url": "https://www.riigiteataja.ee/akt/321112026003"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Kaitseministri andmetel sisenes Eesti õhuruumi 39 Ukraina drooni",
+          "summary": "Kaitseminister Martin Herem teatas 2. detsembril, et märtsist novembrini tuvastati Eesti õhuruumis 39 Ukraina drooni, millest kuus kukkus Eesti territooriumile. Ukraina sõnul ei kasutatud Eesti õhuruumi sihilikult ning minister ei näe alust selles kahelda.",
+          "why": "Ka tahtmatu õhupiiri rikkumine võib inimesi ja taristut ohustada. Ministri kokkuvõte aitab eristada kaht küsimust: kas Eesti suudab ohu õigel ajal märgata ja kuidas sellest elanikke teavitada.",
+          "detail": "Rikkumised registreeriti 12 eri päeval. Heremi sõnul jäeti kolmel korral ohuteavitus saatmata. Ühel neist juhtudest leiti drooni jäänused alles hiljem ega olnud teada, millal droon Eesti õhuruumi sisenes. Seega ei olnud kõik teavitamata juhtumid ühesugused.\n\nMõne juhtumi konkreetne põhjus pole teada. Heremi sõnul ei ole Eestist leitud jäänused andnud tõendeid, mis lükkaks ümber Ukraina selgituse. Minister ütles ka, et Eesti kavatseb parandada õhuruumi seiret. Edasi tasub jälgida, mida muudab riik ohuteavituse korralduses ja kas sellest jõuab avalikkuseni selgem tagasiside.",
+          "sources": [
+            {
+              "name": "ERR: kaitseministri ülevaade",
+              "url": "https://www.err.ee/1610212717/ukraina-droonid-on-sisenenud-eesti-ohuruumi-kokku-39-drooniga"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "London kutsus pärast Kiievi rünnakut välja Venemaa diplomaadi",
+          "summary": "Venemaa rünnakus Kiievile sai kahjustada Ühendkuningriigi suursaadiku residents; Briti välisministeeriumi teatel töötajad viga ei saanud. London kutsus 1. detsembril juhtunu pärast välja Venemaa ajutise asjuri.",
+          "why": "Diplomaadi väljakutsumine on ametlik protest, mitte uus sanktsioon ega sõjaline samm. Juhtum näitab, kuidas sõja tagajärjed võivad vahetult puudutada ka Ukrainas töötavaid välisriikide esindusi.",
+          "detail": "Ühendkuningriigi välisministeerium rõhutas oma avalduses, et rünnakus hukkus ka Ukraina tsiviilelanikke. Avaldus käsitles residentsi kahjustamist rünnaku tagajärjena ega öelnud, et hoone oli sihilikult valitud sihtmärk. Ajutine asjur on diplomaat, kes juhib esindust suursaadiku äraolekul või selle koha täitmata olles.\n\nSee on eraldi areng 30. novembri Kiievi kõnelustest, kus arutati Ukraina pikemaajalisi julgeolekutagatisi. Praegu on Londoni kinnitatud vastus diplomaatiline protest. NATO ja Ukraina välisministrite kohtumine on kavas 2. detsembril; hommikuse ülevaate ajaks ei ole selle tulemusi teada.",
+          "sources": [
+            {
+              "name": "Ühendkuningriigi välisministeerium",
+              "url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires"
+            },
+            {
+              "name": "NATO ametlik päevakava",
+              "url": "https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Eesti hinnatõus kiirenes novembris esialgsel hinnangul 4,3 protsendini",
+          "summary": "Statistikaameti kiirhinnangu järgi olid hinnad Eestis novembris 4,3% kõrgemad kui aasta varem ja 0,2% kõrgemad kui oktoobris. Aastases võrdluses andsid hinnatõusu suurima panuse mootorikütus ja elekter.",
+          "why": "Aastanäitaja aitab hinnata, kui palju on elu aasta jooksul kallinenud. Kuunäitaja näitab värskemat muutust ega pruugi osutada samas suunas: novembris oli kütus aastatagusega võrreldes kallim, kuid oktoobriga võrreldes odavam.",
+          "detail": "Tegemist on harmoneeritud tarbijahinnaindeksiga, mis kasutab teiste Euroopa Liidu riikidega võrreldavat metoodikat ja arvestab ka turistide kulutusi. Eesti riiklik tarbijahinnaindeks lähtub Eesti elanike tarbimisest, mistõttu võivad kahe näitaja tulemused erineda.\n\nKiirhinnang põhineb esialgsetel andmetel. Statistikaamet avaldab novembri riikliku tarbijahinnaindeksi 7. detsembril ja lõpliku harmoneeritud näitaja 16. detsembril. Alles siis saab öelda, kui palju esialgsed hinnangud täpsustusid.",
+          "sources": [
+            {
+              "name": "Statistikaamet",
+              "url": "https://stat.ee/et/uudised/tarbijahindade-harmoneeritud-indeksi-kiirhinnang-novembris-tousid-hinnad-02"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610212414/hinnatousu-veavad-kallinenud-kutus-ja-elekter"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Keskmine brutopalk tõusis 2196 euroni, mediaan oli 1821 eurot",
+          "summary": "Eesti keskmine brutokuupalk oli juulist septembrini 2196 eurot ehk 5,9% kõrgem kui aasta varem. Mediaanpalk oli 1821 eurot: pooled palgatöötajad teenisid sellest vähem ja pooled rohkem.",
+          "why": "Keskmine ei näita hästi, mis palka teenib tüüpiline töötaja, sest väga kõrged palgad tõstavad seda. Samuti ei ütle üleriigiline palgakasv, kas konkreetse pere ostujõud paranes: see sõltub nii pere sissetulekust kui ka sellest, millele raha kulub.",
+          "detail": "Statistikaameti järgi oli infot ja sidet hõlmava tegevusala keskmine brutokuupalk 3847 eurot, majutuses ja toitlustuses aga 1406 eurot. Hariduse tegevusalal tõusis keskmine palk aastaga 8,7%, 2061 euroni. Viimane hõlmab kogu hariduse tegevusala ega näita eraldi õpetajate palka.\n\nPalgatöötajate koguarv püsis aastatagusega võrreldes peaaegu sama, kuid valdkonniti liikus eri suundades. Veonduses ja laonduses vähenes see ligi 4%, majutuses ja toitlustuses kasvas 6%. Andmed näitavad brutopalka enne maksude mahaarvamist. Sama kvartali ostujõu hindamiseks tuleb võrrelda sama perioodi, mitte novembri hinnatõusuga.",
+          "sources": [
+            {
+              "name": "Statistikaamet",
+              "url": "https://www.stat.ee/et/uudised/keskmine-palk-oli-kolmandas-kvartalis-2196-eurot"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610211793/keskmine-palk-oli-kolmandas-kvartalis-2196-eurot"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Gripivaktsiini varud on mitmes vaktsineerimiskohas lõppenud",
+          "summary": "Tervisekassa teatel on enamik Eestisse jõudnud riskirühmadele mõeldud gripivaktsiini varudest kasutatud või broneeritud. Uut kogust oodatakse jaanuaris, kuid Tervisekassa püüab tarne varasemaks tuua.",
+          "why": "Üleriigiline dooside arv ei näita, kas neid jagub konkreetses piirkonnas või raviasutuses. Varasema tarne saamine vähendaks ooteaega, kuid enne kokkulepet pole teada, millal lisadoosid päriselt kohale jõuavad.",
+          "detail": "Tervisekassa hankis hooajaks riskirühmadele 140 000 doosi, millest Eestisse oli jõudnud umbes 103 000. Need olid vaktsineerijatele juba välja jagatud. ERR-i andmetel oli 30. novembriks gripi vastu vaktsineeritud üle 114 000 inimese; see koguarv sisaldab ka väljaspool riskirühmade programmi vaktsineerituid.\n\nTasulise vaktsineerimise varud on eraldi. Tartu Ülikooli kliinikum tühistas osa tasulisi broneeringuid, kuid jätkas riskirühmade vaktsineerimist. Tervisekassa otsib tootjate ja naaberriikide kaudu võimalust tuua lisakoguseid Eestisse enne jaanuari.",
+          "sources": [
+            {
+              "name": "Tervisekassa",
+              "url": "https://tervisekassa.ee/uudised/gripivaktsiini-kattesaadavus-piirkonniti-erinev-jargmise-tarne-varasemaks-toomiseks"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610212144/enamik-riskiruhmadele-moeldud-gripivaktsiini-varudest-on-otsas"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Euroopa Komisjon lubas Lätil airBalticut ajutiselt kuni 175 miljoni euroga toetada",
+          "summary": "Euroopa Komisjon kiitis 1. detsembril heaks Läti päästmisgarantii lennufirmale airBaltic. Kuni 175 miljoni euro suurune garantii aitab firmal katta järgmise kuue kuu rahavajadust.",
+          "why": "airBalticu tegevus puudutab ka Eesti lennuühendusi, sest ettevõte teenindab kõiki kolme Balti riiki. Ajutine garantii aitab teenust jätkata, kuid ei kindlusta, et kõik senised liinid jäävad alles või et ettevõte muutub kasumlikuks.",
+          "detail": "Garantii tähendab, et Läti riik võtab kokkulepitud ulatuses kohustuse katta ettevõtte võlg, kui ettevõte ise seda ei tee. See ei tähenda, et Euroopa Komisjon maksaks lennufirmale kohe 175 miljonit eurot. Komisjon eristas uuest meetmest ka Läti varasemat 30 miljoni euro suurust lühiajalist laenu, mida ta riigiabiks ei pidanud.\n\nLennufirma alustas 14. septembril USA-s maksejõuetusmenetlust, mis võimaldab tegevuse jätkudes võlgu ümber korraldada. Läti peab esitama ümberkorralduskava, kui päästmisabi soovitakse kuue kuu järel pikendada. Järgmised sisulised küsimused on seega firma kulud, võlad ja lennuplaan.",
+          "sources": [
+            {
+              "name": "ERR: Euroopa Komisjoni otsus",
+              "url": "https://www.err.ee/1610212393/brussel-kiitis-heaks-175-miljoni-euro-suuruse-riigiabi-air-balticule"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Pärnu kaitseväelinnaku ehitamiseks pole veel lõplikku otsust",
+          "summary": "Pärnu kaitseväelinnaku detailplaneering on läbinud avaliku arutelu. Kaitseväe hinnangul selgub rajamise otsus tõenäoliselt siis, kui koostatakse aastate 2028–2031 eelarveplaan.",
+          "why": "Planeering ja rahastus on kaks eraldi otsust. Isegi kui linn lubab kavandatud kohas ehitada, ei tähenda see, et riigil oleks ehituseks raha eraldatud või tähtaeg paigas.",
+          "detail": "Linnakut kavandatakse kunagise Sauga mõisa maadele. Pärnu linn on andnud kaitseministeeriumile üle kolm selleks vajalikku krunti ning loodab detailplaneeringu kehtestada 2027. aasta esimeses pooles. Pärnu üksik-jalaväepataljon suleti 2006. aastal; kavandatav linnak oleks varasemast suurem.\n\nVarem on avalikult nimetatud 2029. aastat kui varaseimat võimalikku aega, mil Pärnus võiks taas ajateenistusse asuda. Kaitsevägi rõhutas detsembris, et ei saa praegu ajakava lubada. Jälgida tasub kaht eraldi sammu: planeeringu kehtestamist Pärnus ja ehitusraha otsust riigi eelarveplaanis.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610212555/kaitsevagi-lukkab-parnu-linnaku-otsuse-jargmisse-eelarveperioodi"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Berkshire Hathaway teatas Warren Buffetti surmast",
+          "summary": "USA investor Warren Buffett suri 1. detsembril 96-aastaselt, teatas Berkshire Hathaway. Ta muutis kunagise tekstiiliettevõtte kontserniks, kuhu kuuluvad muu hulgas kindlustus- ja tööstusettevõtted.",
+          "why": "Buffetti pärand ei piirdu üksikute aktsiavalikutega: tema juhtimisel kujunes Berkshire’ist ettevõte, mis suunab oma eri äride teenitud raha uutesse investeeringutesse. Juhtkonna vahetus toimus enne tema surma, nii et nüüd on küsimus eelkõige ärimudeli jätkumises.",
+          "detail": "Berkshire’ile kuuluvad tervikuna näiteks kindlustusettevõte GEICO ja patareide tootja Duracell. See eristab Berkshire’i tavalisest fondist, mis peamiselt omab teiste börsiettevõtete aktsiaid. Buffett sai tuntuks lähenemisega, mis seadis lühiajaliste hinnaliikumiste asemel esikohale ettevõtte pikaajalise teenimisvõime.\n\nBuffett andis tegevjuhi ameti Greg Abelile üle 2026. aasta alguses. Sama aasta septembris sai juhatuse esimeheks Howard Buffett ja Warren Buffett jäi auesimeheks. Surmateade ei andnud seega märku erakorralisest juhtkonnavahetusest.",
+          "sources": [
+            {
+              "name": "Berkshire Hathaway teade (PDF)",
+              "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/eb3d24dc3a4446eb853d72a21edd84e0"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "stories": [
         {
