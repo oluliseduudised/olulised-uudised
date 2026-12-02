@@ -226,3 +226,32 @@ $("month").onchange = calendar;
 $("search").oninput = search;
 $("category").onchange = search;
 navigate("day");
+
+async function loadVisitCounter() {
+  const footer = $("visit-count");
+  const site = footer?.dataset.goatcounterSite;
+  if (!site || !/^[a-z0-9][a-z0-9-]*$/.test(site)) return;
+  if (location.origin !== "https://oluliseduudised.ee") return;
+
+  const base = "https://" + site + ".goatcounter.com";
+  const tracker = document.createElement("script");
+  tracker.async = true;
+  tracker.src = "https://gc.zgo.at/count.js";
+  tracker.dataset.goatcounter = base + "/count";
+  tracker.dataset.goatcounterSettings = JSON.stringify({path: "/", no_events: true});
+  document.head.append(tracker);
+
+  try {
+    const response = await fetch(base + "/counter/TOTAL.json?start=month", {credentials: "omit"});
+    if (!response.ok) return;
+    const {count} = await response.json();
+    if (typeof count !== "string" || !/^\d+(?:[.,'’\s]\d{3})*$/.test(count)) return;
+    const total = Number(count.replace(/\D/g, ""));
+    if (!Number.isSafeInteger(total)) return;
+    footer.textContent = "Viimase 30 päeva lehevaatamised · " + total.toLocaleString("et-EE");
+    footer.hidden = false;
+  } catch {
+    // Reading the news works even when the counter is unavailable.
+  }
+}
+loadVisitCounter();
