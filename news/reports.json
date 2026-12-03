@@ -1,6 +1,142 @@
 {
   "reports": [
     {
+      "date": "2026-12-03",
+      "stories": [
+        {
+          "category": "Eesti",
+          "title": "Läti jätab Venemaa piiripunktid avatuks, Eesti selgitab oma otsust Brüsselis",
+          "summary": "Läti julgeolekunõukogu otsustas 2. detsembril jätta Läti ja Venemaa piiripunktid esialgu tööle, kuid tahab tugevdada kontrolli. Samal päeval ütles õiguskantsleri kohusetäitja Olari Koppel ERR-ile, et juhtis Eesti valitsuse tähelepanu sulgemisega seotud küsitavustele juba otsuse tegemisel.",
+          "why": "Eesti ja Läti valisid sarnaste julgeolekumurede puhul erineva meetme. Läti järgmised otsused mõjutavad ka Eestist lähtuvaid reisijaid, sest Eesti maanteepiiripunktid on alates 1. detsembrist suletud.",
+          "detail": "Läti presidendi kantselei teatel hindas julgeolekunõukogu olukorda nii Venemaa kui ka Valgevene piiril. Venemaa suunal esitab Läti siseministeerium valitsusele täpsemad ettepanekud. Nõukogu ei välistanud täiendavaid piiranguid, kui riskid kasvavad.\n\nKoppeli sõnul tõstatas ta küsimused 20. novembri istungil. See on uus teave otsuse ettevalmistuse kohta; tema kantselei hilisem õiguslik hinnang sulgemist ei tühistanud. Euroopa Liidu Nõukogu päevakava järgi annab Eesti 3. detsembril Schengeni komiteele oma meetmest ülevaate. Kavas on Eesti teavitus, mitte EL-i otsus Eesti piiripunktide üle.",
+          "sources": [
+            {
+              "name": "ERR: Koppeli intervjuu",
+              "url": "https://www.err.ee/1610212936/koppel-teavitas-valitsust-piiri-sulgemise-kusitavustest-juba-otsuse-tegemisel"
+            },
+            {
+              "name": "Läti presidendi kantselei",
+              "url": "https://www.president.lv/lv/jaunums/par-valsts-prezidenta-sasaukto-nacionalas-drosibas-padomes-sedi-34"
+            },
+            {
+              "name": "EL-i Nõukogu päevakava",
+              "url": "https://www.consilium.europa.eu/et/press/press-releases/2026/12/02/media-advisory-justice-and-home-affairs-council-of-3-and-4-december-2026/"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Ukraina teatel lubasid liitlased Brüsselis 400 miljonit dollarit uut sõjalist abi",
+          "summary": "Ukraina välisminister Andrii Sõbiha ütles 2. detsembri Ukraina–NATO nõukogu kohtumise järel, et partnerid kinnitasid 400 miljoni USA dollari väärtuses uut sõjalist abi. Norra teatas eraldi 1,4 miljardi Norra krooni suurusest humanitaarabist.",
+          "why": "Sõjaline abi ja humanitaarabi täidavad eri ülesandeid: üks toetab Ukraina kaitsevõimet, teine aitab sõja tõttu kannatanud inimesi. Lubaduste praktiline mõju sõltub sellest, millal ja millisel kujul toetus kohale jõuab.",
+          "detail": "Sõbiha nimetas Brüsselis ka kolme uut panust PURL-i ehk programmi, mille kaudu liitlased rahastavad Ukrainale USA-st hangitavat kaitsevarustust. Summad kajastavad Ukraina välisministri koondülevaadet kohtumise järel. Need ei tähenda, et NATO eraldas kogu summa oma ühisest eelarvest või et abi oleks juba kätte saadud.\n\nNorra paketti rahastatakse Nanseni toetusprogrammist ja see hõlmab humanitaarabi Ukrainas ja Moldovas. Norra välisministeeriumi teatel toetatakse muu hulgas sõjast mõjutatud inimeste kaitset ja tervishoiuteenuseid. See pakett ei ole seesama mis sõjalise abi summa.",
+          "sources": [
+            {
+              "name": "Ukraina valitsus",
+              "url": "https://www.kmu.gov.ua/news/andrii-sybiha-vziav-uchast-u-zasidanni-rady-ukraina-nato-na-rivni-ministriv-zakordonnykh-sprav-u-briusseli"
+            },
+            {
+              "name": "Ukrinform: Sõbiha briifing",
+              "url": "https://www.ukrinform.ua/rubric-polytics/4190942-na-radi-ukrainanato-partneri-pidtverdili-400-miljoniv-novoi-vijskovoi-dopomogi-sibiga.html"
+            },
+            {
+              "name": "Norra välisministeerium",
+              "url": "https://www.regjeringen.no/en/whats-new/norway-provides-nok-1.4-billion-in-humanitarian-support-to-ukraine/id3195580/"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Eesti teenuste eksport kasvas kolmandas kvartalis rekordini",
+          "summary": "Statistikaameti ja Eesti Panga 2. detsembri andmetel müüdi Eestist 2026. aasta kolmandas kvartalis välismaale teenuseid 3,817 miljardi euro eest, 6% rohkem kui aasta varem. Import kasvas 3% ja teenuste väliskaubanduse ülejääk suurenes 837 miljonilt 983 miljoni euroni.",
+          "why": "Eesti müüs välismaale teenuseid rohkem, kui sealt ostis, ja vahe kasvas aastaga 146 miljonit eurot. Teenuste ülejääk ei tähenda siiski, et kogu väliskaubandus oleks ülejäägis: kaupade eksporti ja importi need arvud ei hõlma.",
+          "detail": "Muude äriteenuste, näiteks mitmesuguste ettevõtetele osutatavate teenuste eksport suurenes aastaga 12% ja ulatus 1,243 miljardi euroni. Telekommunikatsiooni-, arvuti- ja infoteenuste eksport kasvas 9% ning jõudis 883 miljoni euroni. Transporditeenuste eksport seevastu vähenes 3%.\n\nRekord käib ekspordi euroväärtuse kohta. See ei näita üksi, kui palju suurenes müüdud teenuste maht ilma hinnamuutusteta. Ülejääk oli küll suurem kui aasta varem, kuid väiksem kui 2026. aasta teises kvartalis, mil see oli veidi üle miljardi euro.",
+          "sources": [
+            {
+              "name": "Statistikaamet ja Eesti Pank: andmed ning tabelid",
+              "url": "https://stat.ee/et/uudised/teenuste-eksport-oli-kolmandas-kvartalis-rekordtasemel"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Emakeeleõpetajad küsivad selgust põhikooli e-eksami korralduses",
+          "summary": "Eesti keele ja kirjanduse õpetajad tõid 2. detsembril ERR-is välja mure koolide tehnilise valmisoleku ja kirjaliku teksti automaatse hindamise pärast. Haridusministeeriumi siht on arvutipõhine eesti keele põhikooli lõpueksam 2028. aastal, kuid täpsem formaat peaks selguma 2027. aasta kevadel.",
+          "why": "Arvutipõhise eksami tulemus peaks näitama eelkõige eesti keele oskust, mitte erinevusi klaviatuuril kirjutamise kogemuses. Hindamisviis määrab, kuidas arvestatakse õpilaste vastuseid, millel ei ole ühtainsat õiget sõnastust.",
+          "detail": "Õpetajate esindaja Kaja Sarapuu tõi eraldi esile, et õpilaste klaviatuurioskus on erinev. Ta kahtles ka selles, kas arvuti peaks hindama õpilase enda kirjutatud teksti. Need on õpetajate tõstatatud küsimused; ERR-i kajastus ei kinnita, et kogu 2028. aasta eksam otsustati jätta automaadi hinnata.\n\nMinisteeriumi esindaja Ott Oja sõnul peaksid põhikooli inglise keele ja eesti keele teise keelena e-eksamid 2027. aasta kevadel andma emakeele e-eksami kavandamiseks kogemusi. Need on eri eksamid. Järgmine konkreetne asi, mida jälgida, on emakeele eksami formaadi ja hindamisviisi täpsustumine.",
+          "sources": [
+            {
+              "name": "ERR: õpetajate mure",
+              "url": "https://www.err.ee/1610213045/eesti-keele-opetajad-on-mures-eelseisva-e-eksami-parast"
+            },
+            {
+              "name": "ERR: ministeeriumi vastus",
+              "url": "https://www.err.ee/1610213017/ministeerium-torjub-emakeeleopetajate-muret-e-eksamite-parast"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Maakohus mõistis Kalle Grünthali omastamises süüdi, otsus pole jõustunud",
+          "summary": "Harju maakohus tunnistas 2. detsembril Riigikogu liikme Kalle Grünthali ametisikuna toime pandud omastamises süüdi ja määras 11 946 euro suuruse rahalise karistuse. Esimese astme otsus ei ole jõustunud.",
+          "why": "Juhtum puudutab avalikust rahast hüvitatavate töö- ja erasõitude piiri. Põhiseaduse järgi lõpeks Grünthali mandaat enne tähtaega üksnes siis, kui süüdimõistev otsus jõustub.",
+          "detail": "Kohtu hinnangul võimaldas Grünthal 2023. aasta aprillist oktoobrini kasutada Riigikogu töösõitudeks mõeldud kütusekaarti erasõitudeks. Kohus tuvastas tööga mitteseotud tankimisi 2 940,44 euro ulatuses. ERR-i teatel mõistis kohus Riigikogu Kantselei kasuks välja ligikaudu 2 940 eurot, mis on eraldi rahalisest karistusest.\n\nKohus ei nõustunud kaitse argumendiga, et kaardi kasutamine oli põhjendatud saadiku turvalisuse tagamiseks. Kohtu teate kohaselt ei ole otsus jõustunud. Seega ei saa esimese astme lahendist järeldada, et Grünthal on Riigikogu koha juba kaotanud.",
+          "sources": [
+            {
+              "name": "Eesti Kohtud",
+              "url": "https://www.kohus.ee/ajakirjanikule/uudised/harju-maakohus-tunnistas-kalle-grunthali-omastamises-suudi"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610212912/harju-maakohus-tunnistas-kalle-grunthali-omastamises-suudi"
+            },
+            {
+              "name": "Põhiseadus, § 64",
+              "url": "https://president.ee/et/eesti-vabariik/pohiseadus/"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Hispaania politsei palub kohtul uurida Pedro Sáncheze võimalikku rolli",
+          "summary": "Hispaania kodanikukaitse uurimisüksus palus 2. detsembril kohtul uurida valitsusjuhi kohusetäitja Pedro Sáncheze võimalikku rolli tema lähikondlaste uurimiste takistamises. Sánchez eitas osalemist ja kritiseeris politsei uurimise korraldust.",
+          "why": "Uus vaidlus tekib valimisjärgsel ajal, mil Hispaanias otsitakse uue valitsuse moodustamiseks parlamendis toetust. Politsei taotlus ja kohtu otsus uurimise kohta on kaks eri asja; järgmisena tuleb vaadata, kuidas kohus taotlusele reageerib.",
+          "detail": "Uurijad seostavad kahtlust nn Leire Díeze juhtumiga. Nende hinnangul püüdis uuritav võrgustik nõrgestada uurijate, prokuröride ja kohtunike usaldusväärsust. Politsei peab Sáncheze võimalikku rolli piisavalt oluliseks, et paluda kohtul seda uurida. Sánchez ütles, et ta ei osalenud, ning vaidlustas politsei töö erapooletuse ja menetluslikud tagatised.\n\nErinevalt 30. novembri uudisest, mil Sánchez teatas pärast valimiskaotust PSOE juhi kohalt lahkumisest, puudutab 2. detsembri areng võimalikku kohtumenetlust. Politsei hinnang ei ole süüdimõistev otsus ega kinnitus, et kohus on Sáncheze suhtes uurimise avanud.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610213413/hispaania-politsei-s-nchez-puudis-takistada-oma-liitlaste-uurimisi"
+            },
+            {
+              "name": "EFE: politsei taotlus",
+              "url": "https://efe.com/espana/2026-12-02/pedro-sanchez-papel-relevante-caso-leire/"
+            },
+            {
+              "name": "EFE: Sáncheze vastus",
+              "url": "https://efe.com/espana/2026-12-02/psoe-informe-uco-sanchez-caso-leire/"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "„Jõulutunneli“ annetustest rahastatakse üliõpilaste stipendiume",
+          "summary": "Tartu Ülikooli Sihtasutus teatas 2. detsembril, et „Jõulutunneli“ annetused aitavad rahastada nende üliõpilaste õpinguid, kellel on majanduslikke, tervisega seotud või sotsiaalseid takistusi. Esimene konkurss on kavas 2027. aasta kevadsemestril ja ühe stipendiumi suurus on vähemalt 1500 eurot semestris.",
+          "why": "Ka õppemaksuta õppides tuleb katta elamis- ja muud igapäevakulud. Stipendium võib mõnel üliõpilasel vähendada vajadust õpingute kõrvalt töötada; programmi ulatus selgub siis, kui toetuste arv otsustatakse.",
+          "detail": "Annetused lähevad Tartu Ülikooli Sihtasutuse olemasolevasse Seitsmenda samba fondi. Stipendium on suunatud heade õpitulemustega ühiskondlikult aktiivsetele noortele, kelle õpingud on takistatud. Sihtasutuse nõukogu määrab stipendiumide täpse arvu ja suuruse. Annetusliinid avanevad 18. detsembril ja saade on eetris 25. detsembril.\n\nEUROSTUDENTi värske Eesti uuringu järgi töötab õpingute kõrval ligikaudu 62% üliõpilastest. Töötavatest üliõpilastest ütles 51%, et ilma palgatööta ei saaks nad endale kõrgharidust lubada; 2022. aasta uuringus ütles seda 43%. See on töötavate tudengite hinnang, mitte osakaal kõigist üliõpilastest.",
+          "sources": [
+            {
+              "name": "Tartu Ülikooli Sihtasutus",
+              "url": "https://sihtasutus.ut.ee/news/joulutunnel-and-university-of-tartu-foundation-call-for-action-to-reduce-educational-inequality-and-pave-the-way-for-estonia-s-future"
+            },
+            {
+              "name": "Praxis: EUROSTUDENT 9, joonis 4",
+              "url": "https://praxis.ee/uploads/2026/05/E9_lo%CC%83pparuanne.pdf#page=21"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "stories": [
         {
