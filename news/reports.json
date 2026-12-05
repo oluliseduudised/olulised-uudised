@@ -1,6 +1,130 @@
 {
   "reports": [
     {
+      "date": "2026-12-05",
+      "stories": [
+        {
+          "category": "Eesti",
+          "title": "Isamaa rahastamise asi jõudis kohtusse, erakonda ennast ei süüdistata",
+          "summary": "Prokuratuur saatis 4. detsembril Isamaa rahastamise kriminaalasja kohtusse. Viit inimest ja kaht juriidilist isikut süüdistatakse keelatud annetuste tegemises; annetuste vastuvõtmise menetlus lõpetati süüdistust esitamata.",
+          "why": "Erakonda saab toetada ka nii, et keegi teine tasub tema kampaaniaarve. Rahastamisreeglid aitavad valijal näha, kelle toel erakond tegutseb. Kohus peab nüüd hindama annetuste tegemise süüdistust, mitte otsustama erakonna süü üle.",
+          "detail": "Prokuratuuri väitel korraldati 2020. aasta sügisel Isamaa toetuseks sotsiaalmeediakampaaniat, mille eesmärk oli värvata liikmeid ja suurendada olemasolevate liikmete aktiivsust. Süüdistuse järgi rahastati aastatel 2020–2023 erakonda toetanud teenuseid vähemalt 313 000 euro ulatuses MTÜ Isamaalised ja OÜ Pambos Holdingsi kaudu. See summa on süüdistuse väide, mitte kohtu tuvastatud kahju ega erakonnale määratud karistus.\n\nIsamaa esimees Urmas Reinsalu ütles ERR-ile, et erakond kavatseb nõuda prokuratuurilt õigusabikulude hüvitamist. Varasem kahtlustus puudutas ka annetuste vastuvõtmist, ent selles osas keegi kohtu ette ei lähe. Süüdistus annetuste tegemises ei tähenda, et süü oleks tõendatud.",
+          "sources": [
+            {
+              "name": "Prokuratuur",
+              "url": "https://www.prokuratuur.ee/uudised/prokuratuur-saatis-erakonna-rahastamise-kriminaalasja-kohtusse"
+            },
+            {
+              "name": "ERR: Reinsalu vastus",
+              "url": "https://www.err.ee/1610215660/reinsalu-esitame-prokuratuurile-noude-erakonna-oigusabikulude-katmiseks"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Eesti tööstustoodang kasvas oktoobris 8,2 protsenti",
+          "summary": "Statistikaameti 4. detsembri andmetel kasvas Eesti tööstustoodangu maht oktoobris aastaga 8,2%. Töötlevas tööstuses, kuhu kuuluvad näiteks elektroonika- ja puidutootjad, kasvas maht 6,8%.",
+          "why": "Toodangu maht näitab, kui palju rohkem toodeti, mitte pelgalt seda, kui palju ettevõtted müügist eurosid said. Püsiv kasv võiks tähendada rohkem tööd ka tarnijatele, kuid ühe kuu näit ei ütle, kas see jätkub.",
+          "detail": "Töötleva tööstuse toodang kasvas aastavõrdluses neljandat kuud järjest. Elektroonikatoodete tootmine suurenes 27,6%, puidutöötlemine 3,4% ja toiduainete tootmine 2,2%. Toiduainete tootmise kasv järgnes kahele languskuule. Septembriga võrreldes kasvas kogu tööstuse maht hooajalisi kõikumisi arvestades 3,4%.\n\nTöötleva tööstuse ekspordimüügi väärtus suurenes jooksevhindades 16,8%. Seda ei saa lugeda sama suureks ekspordimahu kasvuks: müügitulu võivad kasvatada nii tellimuste hulk kui ka hinnad ja müüdavate toodete valik.",
+          "sources": [
+            {
+              "name": "Statistikaamet",
+              "url": "https://www.stat.ee/et/uudised/toostustoodang-kasvas-oktoobris-82"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610215432/toostusettevotete-toodangu-maht-tegi-korraliku-huppe"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Petserimaalt Eestisse kolivatele peredele kavandatakse kuni 10 000 eurot",
+          "summary": "Valitsus kavandab Eesti kodanike leibkondadele, kes kolivad ajalooliselt Petserimaalt Eestisse, kuni 10 000 euro suurust toetust. ERR-i 4. detsembri kajastuse järgi on selleks 2026. aastal kavas suunata 150 000 eurot.",
+          "why": "Ühekordne toetus võib aidata kolimise ja elukoha kuludega, kuid ei lahenda pere püsiva sissetuleku ega tervisekindlustuse küsimust. See meede on mõeldud ümberasujatele, mitte kõigile, kelle igapäevaelu maanteepiiri sulgemine mõjutab.",
+          "detail": "Kolimistoetus on eraldi meede varem kajastatud piirialade omavalitsuste abipaketist. ERR-i teatel on tavapärane ühekordne tagasipöördumistoetus majanduslikku tuge vajavale Eesti kodanikule olnud kuni 640 eurot. Kui kõik leibkonnad saaksid kavandatud ülempiiri, jätkuks 150 000 eurost 15 leibkonnale; väiksemate toetuste korral saaks abi rohkem peresid.\n\nSetomaa Liidu esindaja tõi ERR-ile esile rahvapensioni ja tervisekindlustuse küsimuse. Opositsioonipoliitikud kritiseerisid nii meetme ülesehitust kui ka seda, et piirisuletuse tagajärgi leevendatakse nende hinnangul hilja. Eelarvekava ei näita veel seda, kui palju peresid kolib või kui palju kellelegi välja makstakse.",
+          "sources": [
+            {
+              "name": "ERR: toetuse plaan",
+              "url": "https://www.err.ee/1610216122/sel-aastal-voib-idapiiri-sulgemise-toetuse-saada-kuni-15-perekonda"
+            },
+            {
+              "name": "ERR: opositsiooni reaktsioon",
+              "url": "https://www.err.ee/1610215927/opositsioon-peab-valitsuse-kolimistoetust-labimotlematuks-ja-ohtlikuks"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Eesti toetas Pariisis ühisavaldust Venemaa varilaevastiku kohta",
+          "summary": "Eesti toetas 4. detsembril Prantsusmaa ja Ühendkuningriigi ühisavaldust Venemaa varilaevastiku vastu. Avalduse toetajad tahavad paremini jagada infot ning laiendada survet laevadele ja nende tegevust toetavatele ettevõtjatele.",
+          "why": "Piirangud toimivad paremini, kui riigid ei kontrolli samu laevu ja ettevõtteid üksteisest teadmata. Puuduliku kindlustusega laeva õnnetuse korral võib osa reostuse koristamise kulust jääda rannikuriigile.",
+          "detail": "Varilaevastikuks nimetatakse siin laevu ja neid teenindavaid võrgustikke, mis aitavad Venemaal piirangutest hoolimata naftakaubandust jätkata. Avaldus seob selle nii Venemaa sõja rahastamise kui ka meresõiduohutusega. Osalejad tahavad uurida ka võimalusi piirata Venemaa naftatoodete importi kolmandatest riikidest.\n\nAvaldus on poliitiline kokkulepe koostööd tugevdada, mitte uus Euroopa Liidu sanktsiooniakt. Järgmine sisuline muutus oleks näiteks uus ametlik sanktsiooninimekiri või vastu võetud piirang. Eesti ja Läti on Prantsusmaa avaldatud tekstis toetajatena eraldi nimetatud.",
+          "sources": [
+            {
+              "name": "Prantsusmaa välisministeerium: ühisavaldus",
+              "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/conference-ministerielle-consacree-a-la-lutte-contre-la-flotte-fantome-et-contre-le-contournement"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Euroopa Komisjon maksis Ukrainale kaitsekuludeks 1,79 miljardit eurot",
+          "summary": "Euroopa Komisjon teatas, et maksis 4. detsembril Ukrainale 1,79 miljardit eurot kaitsekulude katteks. Väljamakse tehti olemasolevast Ukraina toetuslaenust, mille kogumaht võib ulatuda 90 miljardi euroni.",
+          "why": "Väljamakse tähendab, et raha on üle kantud, mitte üksnes lubatud. See ei näita veel, millal rahastatud hanked on tehtud või millal ostetu Ukrainasse jõuab.",
+          "detail": "Euroopa Liit lõi Ukraina toetuslaenu 2026. aasta veebruaris. Programmis on eraldi eelarvetoetuse ja kaitse rahastamise osa. 4. detsembri makse kuulub kaitseossa; 90 miljardit eurot on kogu laenuraamistiku ülempiir, mitte selle päeva makse.\n\nTegu ei ole sama abiga, mida uudistes kajastati NATO–Ukraina nõukogu raames antud lubaduste või Saksamaa eraldi toetusena. Nende teadete kõrvutamisel tasub jälgida, kas jutt käib poliitilisest lubadusest, raha maksmisest või juba toimunud tarnest.",
+          "sources": [
+            {
+              "name": "Euroopa Komisjon",
+              "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en"
+            },
+            {
+              "name": "Ukrainska Pravda",
+              "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066060/index.amp"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Ministeerium ei näe Peipsiääres riigigümnaasiumi avamiseks piisavalt õpilasi",
+          "summary": "Haridusministeeriumi hinnangul ei piisa Peipsiääre praegusest õpilaste arvust riigigümnaasiumi ega selle õppekoha avamiseks. Vallas praegu gümnaasiumi ei ole.",
+          "why": "Peipsiääre noore jaoks sõltub koolivalik pärast 9. klassi ka sellest, kas kooli saab iga päev mõistliku ajaga sõita või on vaja mujal elada. Parem ühendus olemasolevate koolidega võib ligipääsu muuta ka uue kooli avamiseta.",
+          "detail": "Ministeeriumi haridustaristu ja -võrgu osakonna juhataja Indrek Riisaar põhjendas ERR-ile seisukohta praeguse õpilaste arvuga. See on hinnang praegusele olukorrale, mitte otsus, et piirkonnas ei või kunagi gümnaasiumi olla.\n\nVallavolikogu 25. novembri materjalides oli 99 gümnaasiumis õppivast valla elanikust 57 Tartu linna koolides. Volikogus käsitleti muu hulgas koostööd olemasolevate koolidega ning sõidu või majutuse toetamist. Need on võimalikud lahendused, mitte uued juba kinnitatud toetused. Vald pakub eraldi ka olemasolevat 50-eurost igakuist õppetoetust tingimustele vastavatele gümnaasiumiõpilastele üldjuhul septembrist maini.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610214343/ministeerium-ei-anna-peipsiaare-vallale-lootust-endale-gumnaasium-saada"
+            },
+            {
+              "name": "Peipsiääre vallavolikogu materjalid",
+              "url": "https://atp.amphora.ee/peipsiaarevv2017/Items/Download/426789/files/412154/bytes/?dl=1"
+            },
+            {
+              "name": "Peipsiääre vald: õppetoetus",
+              "url": "https://www.peipsivald.ee/oppetoetus"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "2027. aasta noortepealinna saab valida 14. detsembrini",
+          "summary": "2027. aasta noortepealinna finalistid on Kohtla-Järve, Lääne-Harju vald ja Tallinn. Avalik hääletus kestab 14. detsembrini ning tiitliga kaasneb võitjale 30 000 eurot arengutoetust.",
+          "why": "Tiitel annab võitjale raha noortele mõeldud tegevuste arendamiseks. Avalik hääletus on üks osa valikust: suurema kaalu annavad omavalitsuste noorte esinduskogud.",
+          "detail": "Avalikul hääletusel saab osaleda ministeeriumi veebilehel ühe e-posti aadressiga üks kord. Avalik hääletus moodustab tulemusest 40%. Ülejäänud 60% annavad omavalitsuste noortevolikogud või noorteaktiivid, kes järjestavad finalistid; igal osaleval omavalitsusel on üks hääl.\n\nMinisteeriumi lehel saab enne valikut lugeda finalistide kavade kohta. Näiteks seob Kohtla-Järve oma kava Noortefestiga, Tallinn pakub osalusfestivali ning Lääne-Harju noorte eestvedamisel toimuvat festivali. Need on kandidaatide plaanid, mitte juba rahastatud üritused.",
+          "sources": [
+            {
+              "name": "Haridus- ja Teadusministeerium: kandidaadid ja hääletus",
+              "url": "https://hm.ee/noortepealinn"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "stories": [
         {
