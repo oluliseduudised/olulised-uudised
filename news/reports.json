@@ -1,6 +1,142 @@
 {
   "reports": [
     {
+      "date": "2026-12-06",
+      "stories": [
+        {
+          "category": "Eesti",
+          "title": "Eesti ja teised Balti riigid tihendavad Prantsusmaaga koostööd vaenuliku mõjutamise vastu",
+          "summary": "Eesti, Läti, Leedu ja Prantsusmaa avaldasid 5. detsembril koostöödeklaratsiooni. Nad tahavad jagada rohkem teavet vaenuliku välissekkumise kohta ja vajaduse korral oma vastust kooskõlastada.",
+          "why": "Kui sama eksitav väide levib eri riikides, aitab teabe jagamine aru saada, kas tegu on seotud juhtumitega. Valimiste eel on üks küsimus, kuidas suured platvormid selliseid riske vähendavad ilma seaduslikku arutelu piiramata.",
+          "detail": "Ühisavaldus võeti vastu 4. detsembril. Selles nimetatakse näiteks oluliste teenuste taristu kaitsmist ja koostööd võimaliku sekkumise tuvastamisel. Prantsusmaa ja Eesti kirjeldavad ka plaani teha omavahel tihedamat koostööd, ent dokumendis ei ole uue ühise reageerimiskorra käivitamise kuupäeva.\n\nÜks konkreetne töö on Euroopa Komisjoni valimisjuhiste uuendamine. Need suunised käsitlevad seda, kuidas väga suured veebiplatvormid ja otsingumootorid hindavad ning vähendavad valimistega seotud riske. Eelnõu tagasiside tähtaeg oli 1. detsember. Nelja riigi deklaratsioon väljendab kavatsust töös osaleda, aga ei kehtesta platvormidele uusi reegleid.",
+          "sources": [
+            {
+              "name": "Prantsusmaa välisministeerium: deklaratsioon",
+              "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-intention-cooperation-franco-balte-visant-a-detecter-dissuader-et-contrer-les"
+            },
+            {
+              "name": "Euroopa Komisjon: suuniste kavand",
+              "url": "https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-revised-election-guidelines-under-digital-services-act-dsa"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Eesti elektri keskmine börsihind oli novembris ligi kaks korda kõrgem kui oktoobris",
+          "summary": "Nord Pooli Eesti hinnapiirkonnas maksis megavatt-tund elektrit oktoobris keskmiselt umbes 82 eurot ja novembris 163 eurot. Kuu keskmised on käibemaksuta ega näita ühe kodu kogu elektriarvet.",
+          "why": "Kuuhinna tõus mõjutab börsipaketiga ja fikseeritud hinnaga tarbijaid erinevalt. Talvine riigiabi vähendab tingimustele vastavat võrgutasu ehk elektri kohaletoomise hinda; kasutatud elektri eest maksab tarbija endiselt.",
+          "detail": "Ühe kilovatt-tunni börsihinnana tähendab see tõusu umbes 8,2 sendilt 16,3 sendini enne käibemaksu. Börsipaketis sõltub tegelik energiakulu ka sellest, millal majapidamine elektrit kasutab. Fikseeritud paketis määrab energia hinna leping, nii et börsi kuuhinna muutus ei kandu samal viisil arvele.\n\nElering tõi novembri alguse hinnatõusu taustana välja muu hulgas vähese tuuletoodangu ja tootmisseadmete hooldused. See hinnang käis kuu alguse kohta. Kliimaministeeriumi järgi hüvitab riik kodutarbija elektri võrgutasu üldjuhul kuni 300 kWh kuutarbimise eest; suurema tarbimise korral jääb ülejäänud mahu võrgutasu tavapäraseks.",
+          "sources": [
+            {
+              "name": "Nord Pooli Eesti hinnapiirkonna kuutabel",
+              "url": "https://elekter.rahakalkulaator.ee/elektri-hind-kuude-kaupa/"
+            },
+            {
+              "name": "Eleringi hinnakommentaar",
+              "url": "https://www.elering.ee/artikkel/hinnakommentaar-balti-elektrihinna-tostsid-korgele"
+            },
+            {
+              "name": "Kliimaministeerium: talvine energiaabi",
+              "url": "https://kliimaministeerium.ee/uudised/valitsus-leevendab-talviseid-energiaarveid"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Ukraina ja Euroopa liitlased paluvad Venemaal kokku leppida rahukõneluste kuupäeva",
+          "summary": "Ukraina, EL, NATO ja viis Euroopa riiki kutsusid Venemaad kokku leppima rahukõneluste kuupäeva. Avaldus järgnes 4. detsembri veebikohtumisele, kus osalesid ka USA esindajad.",
+          "why": "Liitlaste valmisolek ei tähenda veel, et läbirääkimised algavad. Järgmine oluline muutus oleks kuupäev ja formaat, mille ka Venemaa on kinnitanud.",
+          "detail": "Avalduse tegid Ukraina, EL, NATO ning Prantsusmaa, Saksamaa, Itaalia, Poola ja Ühendkuningriik. Nad pakkusid välja kohtumise, kus osaleksid Ukraina ja Venemaa ning USA ja Euroopa esindajad. Ühtki kokku lepitud kuupäeva avaldus ei nimetanud. USA esindaja Jared Kushner ütles eraldi, et osalejad jõudsid üksmeelele järgmistes sammudes.\n\nKohtumisel arutati ka julgeolekutagatisi ehk seda, millist tuge võiks Ukraina saada uue rünnaku ärahoidmiseks. Ettevalmistus ei tähenda, et tingimused oleks juba kokku lepitud. Diplomaatiline samm on eraldi Euroopa Komisjoni 4. detsembri kaitseraha väljamaksest.",
+          "sources": [
+            {
+              "name": "Ühendkuningriigi valitsus: ühisavaldus",
+              "url": "https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610216377/soja-1746-paev-laas-teatas-valmisolekust-alustada-venemaaga-rahulabiraakimisi"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Valgast saab 7. detsembrist hommikul ümberistumiseta Tallinna sõita",
+          "summary": "Elron muudab 7. detsembril ida- ja lõunasuuna rongide sõiduplaani. Valgast saab hommikul otse Tallinna ning Põlva ja Koidula suunalt saabujatel lüheneb Tartus ümberistumisaeg üheksale minutile.",
+          "why": "Otserong vähendab ümberistumisi ning lühem ooteaeg muudab teekonna Lõuna-Eestist Tallinna kiiremaks. Muutub ka teiste rongide väljumisaeg, nii et vana sõiduplaan ei pruugi enam kehtida.",
+          "detail": "Elroni sõnul muutub graafik sellepärast, et raudteetööd jõuavad järgmisse etappi. Tartu–Valga rongi sõiduaeg lüheneb kümne minuti võrra pärast selleks aastaks kavandatud remonttööde lõppu. Tallinna–Aegviidu–Tapa suunal tiheneb õhtune tipptunni ühendus.\n\nEraldi muudatus puudutab rahvusvahelist liiklust. Tallinna–Tartu–Riia otserongi liin pikeneb Daugavpilsini: Läti vedaja Vivi järgi saab uuendatud liinil Tallinnast sõita alates 13. detsembrist ja Daugavpilsist alates 14. detsembrist. Need kuupäevad ei muuda Eesti-sisese graafiku algust.",
+          "sources": [
+            {
+              "name": "Elron: Eesti-sisene graafik",
+              "url": "https://elron.ee/elronist/uudised/uus-soiduplaan-parandab-louna-eesti-rongiuhendusi-tallinnaga"
+            },
+            {
+              "name": "Vivi: rahvusvahelised sõiduplaanid",
+              "url": "https://www.vivi.lv/en/information-for-passengers/international-routes/"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Noortevaldkonna seaduse kavale saab tagasisidet anda 7. detsembrini",
+          "summary": "Haridus- ja Teadusministeerium ootab 7. detsembrini arvamusi noortevaldkonna seaduse ettevalmistava kava kohta. Üks ettepanek on koguda üleriigiliselt paremaid andmeid selle kohta, kes pakub huviringe ja teisi noortetegevusi.",
+          "why": "Praegu ei pruugi perel või omavalitsusel olla head ülevaadet, millised huviringid piirkonnas tegutsevad. Ühtlasemad andmed võiksid aidata näha nii valikuid kui ka kohti, kus tegevusi napib; avalik arutelu ei tähenda, et selline lahendus on juba otsustatud.",
+          "detail": "Ministeerium kaalub olemasoleva Eesti hariduse infosüsteemi laiendamist rohkematele noortetegevuste pakkujatele. Kavas on ka ettepanekud kehtestada tegevustele ja noortega töötajatele ühised põhinõuded. Jutt käib ettevalmistavast dokumendist: seaduseelnõu ja rakendusreeglid koostatakse pärast tagasisidet.\n\nArvamust võivad avaldada kõik soovijad, sealhulgas noored. Ministeerium viitab selleks eelnõude infosüsteemile ja e-posti aadressile. Pärnu koolide huviringide nimekiri ARNOs on eraldi kohalik teenus, mis on juba kasutusel.",
+          "sources": [
+            {
+              "name": "Haridus- ja Teadusministeerium: kava ja tagasiside",
+              "url": "https://www.hm.ee/uldharidus-ja-noored/noortevaldkond/uue-noortevaldkonna-seaduse-valjatootamine"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610214509/riik-koondab-huviringide-info-uhte-registrisse"
+            },
+            {
+              "name": "Pärnu ARNO: koolide huviringid",
+              "url": "https://arno.parnu.ee/huviringid/"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "EL-i ministrid kutsuvad otsustajaid lastele nende arvamuse mõju selgitama",
+          "summary": "EL-i justiitsministrid kiitsid 4. detsembril heaks järeldused laste kaasamise kohta. Nende järgi peaks laps pärast oma arvamuse avaldamist saama arusaadava selgituse, kuidas seda otsuses arvesse võeti.",
+          "why": "Tagasiside aitab eristada sisulist kaasamist sellest, kui noortelt lihtsalt küsitakse arvamust. See ei tähenda, et iga ettepanek tuleb ellu viia, küll aga peaks otsustaja selgitama, miks midagi tehti või tegemata jäeti.",
+          "detail": "Ministrid käsitlesid laste õigust olla ära kuulatud neid puudutavates poliitilistes, haldus- ja kohtuotsustes. Nad rõhutasid, et osalemine peab olema vabatahtlik ja turvaline, ning kutsusid lapsi kaasama ka nende veebiturvalisust puudutava poliitika kujundamisse. Brüsselis rääkisid ministritele oma kogemusest kaks 18-aastast noort Iirimaalt ja Leedust.\n\nNõukogu järeldused annavad poliitilise suuna olemasoleva õiguse paremaks rakendamiseks, kuid ei ole uus seadus. Üks juba toimiv kohalik kaasamisviis on Pärnu noortevolikogu, mis teeb linnale ettepanekuid. Selle valimistel saavad osaleda Pärnus elavad või õppivad 13–26-aastased noored.",
+          "sources": [
+            {
+              "name": "EL-i nõukogu: kohtumise tulemus",
+              "url": "https://www.consilium.europa.eu/en/meetings/jha/2026/12/04/"
+            },
+            {
+              "name": "Pärnu linn: noortevolikogu",
+              "url": "https://parnu.ee/haridus-kultuur-sport/noored/noortevolikogu"
+            }
+          ]
+        },
+        {
+          "category": "Muu",
+          "title": "Pärnu tähistab Soome iseseisvuspäeva ja 70 aastat sõprust Vaasaga",
+          "summary": "Pärnus heisatakse 6. detsembril kell 9 Vaasa pargis Soome lipp. Kell 17 algava Pärnu Linnaorkestri kontserdi teine pool on pühendatud Pärnus elavatele soomlastele ning Pärnu ja Vaasa 70-aastasele sõprusele.",
+          "why": "Sõpruslinnade suhe loob kohalikele asutustele ja kogukondadele võimalusi otse suhelda ka väljaspool riikide ametlikke kohtumisi. Pärnu ja Vaasa side algas juba 1956. aastal, aastakümneid enne Eesti iseseisvuse taastamist.",
+          "detail": "Soome kuulutas end iseseisvaks 6. detsembril 1917. Pärnu linn ja Pärnu Soome Selts korraldavad Vaasa pargis ühise lipuheiskamise. Vaasa linn loeb sõpruslinnade suhte alguseks 1956. aastat.\n\nKontserdimajas kõlab nii Eesti kui ka Soome heliloojate looming. Kava teises pooles on teiste seas Jean Sibeliuse jõululaulud ja Heino Elleri palad. Linnaraamatukogu jätkab Soome kirjanduse tutvustamist ka 7. ja 17. detsembri raamatuklubides.",
+          "sources": [
+            {
+              "name": "Pärnu linn: sündmuste kava",
+              "url": "https://parnu.ee/uudised/puhapaeval-tahistatakse-soome-iseseisvuspaeva"
+            },
+            {
+              "name": "Vaasa linn: sõpruslinn Pärnu",
+              "url": "https://www.vaasa.fi/en/international-vaasa/sister-cities/parnu/"
+            },
+            {
+              "name": "Eesti Muusika Infokeskus: kontserdikava",
+              "url": "https://www.emic.ee/parnu-linnaorkester---klassikatahed-jouluklassika-ja-70-aastat-parnu-ja-vaasa-soprust"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "stories": [
         {
