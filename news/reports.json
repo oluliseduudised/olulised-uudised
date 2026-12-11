@@ -1,6 +1,146 @@
 {
   "reports": [
     {
+      "date": "2026-12-11",
+      "stories": [
+        {
+          "category": "Eesti",
+          "title": "Nõukoda soovitab näidata noortele postitusi vaikimisi avaldamisaja järgi",
+          "summary": "Noorte sotsiaalmeedia mõjude ja vaimse tervise nõukoda tutvustas 10. detsembril valitsusele oma ettepanekuid. Üks neist muudaks alaealiste uudisvoo vaikimisi kronoloogiliseks: kõige uuemad postitused ilmuksid ettepoole.",
+          "why": "ELi digiteenuste määrus nõuab väga suurtelt platvormidelt juba võimalust kasutada soovitusi, mis ei põhine kasutaja profiilil. Nõukoja ettepanek läheks kaugemale: noor ei peaks ise teist vaadet otsima ning postitusi näidataks ilmumisaja järgi.",
+          "detail": "Nõukoda soovitab ka, et alaealiste kontod oleksid vaikimisi privaatsed ning platvormile saaks esitada kaebusi eesti keeles. Koolides tuleks seadmete ja tehisaru kasutamise reeglid nõukoja hinnangul kokku leppida koos õpilastega. Raporti järgi osales sajas koolitöötoas kokku 1550 õpilast. See on osalejate arv, mitte kogu Eesti noorte arvamust esindava küsitluse tulemus.\n\nPeaminister Kristen Michal ütles, et soovitussüsteemide lähem uurimine väärib kaalumist. See ei tähenda, et valitsus oleks ettepanekud vastu võtnud.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610220475/eksperdid-sotsiaalmeediaplatvormid-peavad-votma-suurema-vastutuse-noorte-vaimse-tervise-eest"
+            },
+            {
+              "name": "Nõukoja soovitused",
+              "url": "https://www.riigikantselei.ee/noorte-sotsiaalmeedia-mojude-ja-vaimse-tervise-noukoda/soovitused"
+            },
+            {
+              "name": "Nõukoja vaheülevaade",
+              "url": "https://www.riigikantselei.ee/sites/default/files/documents/2026-12/noorte-noukoja-vaheulevaade-digi.pdf"
+            },
+            {
+              "name": "ELi digiteenuste määrus, artikkel 38",
+              "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng/pdf#page=69"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "ELi riigid leppisid kokku elektri võrgutasude läbirääkimispositsioonis",
+          "summary": "ELi energiaministrid leppisid 10. detsembril kokku ühises seisukohas elektri võrgutasude uute reeglite kohta. Euroopa Parlament peab veel kujundama oma seisukoha, nii et Eesti elektriarve sellest otsusest kohe ei muutu.",
+          "why": "Võrgutasust makstakse elektrivõrgu töö, hoolduse ja arendamise eest. Kui võrku saab tõhusamalt kasutada, võib väheneda vajadus kulukate laienduste järele, kuid see ei tähenda, et tarbitud elektri enda hind langeb.",
+          "detail": "Nõukogu tahab, et võrgutasude arvestus oleks läbipaistvam ja riikide vahel paremini võrreldav. Samal ajal jääks riikidele osa põhimõtete rakendamisel valikuvabadus. Riik saaks näiteks lubada võrguühenduse järjekorras ettepoole projekti, mis on ühendamiseks päriselt valmis, isegi kui selle taotlus esitati hiljem.\n\nSeisukoht toetab eesmärki, et 2030. aasta lõpuks oleks nutiarvesti vähemalt pooltel ja 2033. aasta lõpuks vähemalt 75% lõpptarbijatest. Väga väikese lähteosakaaluga riigid saaksid lisaaega. Need on läbirääkimiste eesmärgid, mitte juba kehtivad uued nõuded.",
+          "sources": [
+            {
+              "name": "ELi nõukogu: võrgutasud",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/"
+            },
+            {
+              "name": "ELi energiaministrite kohtumine",
+              "url": "https://www.consilium.europa.eu/en/meetings/tte/2026/12/10/"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Eesti kaupade eksport kasvas oktoobris 12%",
+          "summary": "Statistikaameti 10. detsembril avaldatud andmetel kasvas Eesti kaupade eksport oktoobris aastaga 12% ja import 8%. Kõige rohkem vedasid kasvu mineraalsed tooted.",
+          "why": "Arvud näitavad kaupade väärtust eurodes, mitte seda, mitu tonni või ühikut rohkem müüdi. Samuti ei näita kaupade bilanss kogu Eesti väliskaubandust, sest teenused, näiteks IT-teenused, siia ei kuulu.",
+          "detail": "Oktoobris veeti Eestist kaupu välja 1,92 miljardi euro ja sisse 2,24 miljardi euro eest. Sissevedu ületas väljavedu 323 miljoni euro võrra, mida on vähem kui aasta varem samal kuul. Eesti päritolu kaupade väljaveo väärtus kasvas 17%; see näitaja jätab kõrvale mujalt toodud ja siit edasi müüdud kaubad.\n\nSuurim eksporditurg oli Soome. Kõige rohkem suurenes aga müük Singapuri, kuhu veeti mullusest enam põlevkivikütteõli. Suurim kasv ja suurim eksporditurg ei ole sama asi.",
+          "sources": [
+            {
+              "name": "Statistikaamet",
+              "url": "https://stat.ee/et/uudised/oktoobris-mojutasid-kaubavahetuse-kasvu-enim-mineraalsed-tooted"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610220304/kaupade-eksport-kasvas-oktoobris-mullusega-vorreldes-12-protsenti"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "EL lükkas seitsme aasta eelarve arutelu jaanuarisse",
+          "summary": "Euroopa Ülemkogu eesistuja António Costa lükkas ERR-i teatel ELi 2028–2034 eelarvearutelu detsembri tippkohtumiselt 2027. aasta jaanuari teise poolde. Hispaania peaminister Pedro Sánchez teatas, et ei saa pärast valimiskaotust praeguses poliitilises olukorras kokkulepet sõlmida.",
+          "why": "See arutelu käib mitme aasta kulupiiride ja prioriteetide, mitte 2027. aasta iga-aastase ELi eelarve üle. Eesti soov saada näiteks Rail Balticule kindel rahastus on jätkuvalt läbirääkimispositsioon, mitte juba tehtud rahastusotsus.",
+          "detail": "Costa pressiesindaja sõnul teatas Sánchez oma seisukohast kirjas. Uue kohtumise eesmärk on eelarves kokku leppida, kuid arutelu edasilükkamine ei taga, et jaanuaris jõutakse lahenduseni.\n\nPikaajalise eelarveraamistiku vastuvõtmiseks peab ELi nõukogu tegema ühehäälse otsuse pärast Euroopa Parlamendi nõusolekut. Seetõttu loeb ka ühe liikmesriigi võimalus kokkulepet toetada. Eesti on varem nimetanud prioriteetidena Rail Balticut ning ELi idapiiri riikide lisarahastust.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610220745/el-lukkas-jargmise-pikaajalise-eelarve-arutelu-edasi"
+            },
+            {
+              "name": "ELi nõukogu: pikaajaline eelarve",
+              "url": "https://www.consilium.europa.eu/en/policies/the-eu-s-long-term-budget-2028-2034/"
+            },
+            {
+              "name": "Eesti valitsus: läbirääkimispositsioon",
+              "url": "https://valitsus.ee/uudised/valitsus-kinnitas-eesti-seisukohad-eli-jargmise-pikaajalise-eelarve-konelusteks"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Toiduamet peatas Oskari Saarepeedi tehase tootmise",
+          "summary": "Põllumajandus- ja Toiduamet kohustas 10. detsembril Oskar LT-d Saarepeedi tehases toidu tootmise ja turule viimise peatama. Amet põhjendas otsust korduvate toiduohutusnõuete rikkumistega.",
+          "why": "Tootmise peatamine ja poelettidelt toote tagasikutsumine on eri sammud. Esimene puudutab tehase edasist tegevust, teine juba müüki jõudnud kindlat toodet või partiid.",
+          "detail": "Amet teatas puudustest muu hulgas seadmete puhtuses ning hoiutemperatuuride ja kuumtöötluse kontrollis. Ameti teatel olid varasemad ettekirjutused ja sunniraha jäänud piisava mõjuta. Ettevõtte juht ütles ERR-ile, et peab peatamist liiga karmiks ja soovib otsuse vaidlustada.\n\nAmet nõudis eraldi ühe 210-grammise E-vaba täissuitsuvorsti partii tagasikutsumist, mille märge on „kõlblik kuni 02.01.2027“. Põhjuseks oli tootest leitud võõrkeha. Ameti teates ei kutsutud tagasi teisi jaemüügis olevaid tooteid.",
+          "sources": [
+            {
+              "name": "Põllumajandus- ja Toiduamet",
+              "url": "https://pta.agri.ee/uudised/pta-peatas-oskar-lt-lihatootmise-korduvate-toiduohutusnouete-rikkumise-tottu"
+            },
+            {
+              "name": "ERR: ameti selgitus ja ettevõtte vastus",
+              "url": "https://www.err.ee/1610220559/pta-pani-ohutusnouete-korduva-rikkumise-tottu-oskari-lihatoostuse-seisma"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Romek Kosenkranius andis ametivande ja asus tööle sotsiaalministrina",
+          "summary": "Romek Kosenkranius andis 10. detsembril Riigikogu ees ametivande ning asus tööle sotsiaalministrina. President oli ta ametisse nimetanud 9. detsembril.",
+          "why": "Ametivanne lõpetas ministrivahetuse. Nüüd vastutab Kosenkranius valitsuses selle eest, kuidas juba otsustatud muudatused sotsiaalvaldkonnas ellu viiakse.",
+          "detail": "Kosenkranius vahetas välja Karmen Jolleri. Ministri ametisse nimetamine oli presidendi otsus peaministri ettepanekul; ametivanne anti eraldi Riigikogu ees. Valitsuse teatel hakkas ta pärast vannet ministri ülesandeid täitma.\n\nÜks vahetult eelnenud otsus oli erihoolekandeteenuste taotlemise reform. Riigikogu võttis selle vastu enne uue ministri ametivannet. Järgmine sisuline küsimus on, kuidas saavad abivajajad teenusele, kui menetlus muutub lihtsamaks, kuid vabu kohti endiselt napib.",
+          "sources": [
+            {
+              "name": "Valitsus",
+              "url": "https://valitsus.ee/uudised/romek-kosenkranius-astus-sotsiaalministri-ametisse"
+            },
+            {
+              "name": "Riigikogu: ametivanne",
+              "url": "https://www.riigikogu.ee/pressiteated/riigikogu-arutas-tahtsa-kusimusena-majanduse-valjavaateid/"
+            },
+            {
+              "name": "Riigikogu: erihoolekandereform",
+              "url": "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kaheksa-seadust-5/"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Üks põhikooli eesti keele eksam hakkab mõõtma nii B1- kui ka B2-taset",
+          "summary": "Haridus- ja Noorteameti teatel mõõdab 2027. aasta kevadel põhikooli eesti keele teise keelena lõpueksam ühe tööga nii B1- kui ka B2-taset. See ei ole eesti keele kui emakeele lõpueksam.",
+          "why": "Ühe eksamiga saab näidata ka kõrgemat keeletaset, ilma et selleks oleks vaja eraldi tööd teha. See ei tähenda, et kõigilt põhikooli lõpetajatelt hakataks juba 2027. aastal B2-taset nõudma.",
+          "detail": "Harno järgi vastab uuel tööl B1-tasemele 40% ja B2-tasemele 70% tulemus. Amet rõhutab, et uue töö protsente ei saa vana eksamiga üks ühele võrrelda. Kirjalik osa toimub 20. aprillil 2027, suuline osa 20.–23. aprillil.\n\nÕppekava muudatuse kava järgi piisaks B1-tasemest 2032. aasta kevadeni ning B2-nõue algaks 2032/33. õppeaastast. Kaugema tähtajaga nõude muudatus on kooskõlastamisel, erinevalt juba teatatud kevadisest eksamivormist.",
+          "sources": [
+            {
+              "name": "Haridus- ja Noorteamet: uus eksam",
+              "url": "https://www.harno.ee/uudised/uus-eesti-keel-teise-keelena-pohikooli-lopueksam-arvestab-opilaste-keeleoskust-ja"
+            },
+            {
+              "name": "Harno eksamikalender",
+              "url": "https://harno.ee/lopueksamid"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "stories": [
         {
