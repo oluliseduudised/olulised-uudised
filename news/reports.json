@@ -1,6 +1,162 @@
 {
   "reports": [
     {
+      "date": "2026-12-13",
+      "stories": [
+        {
+          "category": "Eesti",
+          "title": "Eesti 200 jätab 2027. aasta Riigikogu valimised vahele",
+          "summary": "Eesti 200 volikogu otsustas 12. detsembril, et erakond ei esita 7. märtsi Riigikogu valimisteks oma nimekirja. Erakonna esimehe Kristina Kallase sõnul võttis volikogu sihiks 2029. aasta kohalikud valimised.",
+          "why": "Üks praegune valitsuserakond jääb valimissedelilt sellisel kujul kõrvale, kuid tema praegused mandaadid selle otsusega ei lõpe. Alles kandidaatide nimekirjade selgumisel on näha, kas ja kuidas mõni Eesti 200 poliitik siiski kandideerib.",
+          "detail": "Eesti 200 sai 2023. aasta Riigikogu valimistel 14 kohta ja läks valitsusse koos Reformierakonna ning Sotsiaaldemokraatliku Erakonnaga. ERR-i teatel on Eesti 200 toetus küsitlustes pikemat aega jäänud alla viieprotsendise valimiskünnise. Kallas ütles, et volikogus pooldas enamik pausi, ja teatas, et ei kavatse pärast kevadist üldkogu erakonda edasi juhtida. Otsus ei tähenda erakonna laialiminekut ega ministrite kohest lahkumist.\n\nKandidaatide esitamine lõpeb 21. jaanuaril 2027 kell 18.00. Riigikogu valimistel saab kandideerida ka üksikkandidaadina. Teise erakonna nimekirjas ei saa kandideerida, jäädes samal ajal Eesti 200 liikmeks. Volikogu otsus ei näita, millise valiku üks või teine poliitik teeb.",
+          "sources": [
+            {
+              "name": "ERR: volikogu otsus",
+              "url": "https://www.err.ee/1610221963/eesti-200-ei-osale-riigikogu-valimistel"
+            },
+            {
+              "name": "ERR: intervjuu Kristina Kallasega",
+              "url": "https://www.err.ee/1610222992/kallas-eesti-200-st-votsime-sihiks-2029-aasta-kohalikud-valimised"
+            },
+            {
+              "name": "Riigi valimisteenistus: kandideerimisõigus",
+              "url": "https://www.valimised.ee/valimiste-meelespea/kandideerijale/kandideerimisoigus"
+            },
+            {
+              "name": "Riigi valimisteenistus: tähtajad",
+              "url": "https://www.valimised.ee/et/riigikogu-2027/valimistoimingud-ja-tahtajad-riigikogu-valimine-2027"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Kiiev toetab pühadeaegse relvarahu ettepanekut",
+          "summary": "Ukraina president Volodõmõr Zelenskõi kinnitas 12. detsembril Euroopa Ülemkogu eesistujale António Costale, et Kiiev toetab USA ettepanekut peatada pühade ajal sõjategevus. Donald Trumpi sõnul nõustus Venemaa kahe ajutise pausiga, kuid ühist avalikku kokkuleppeteksti ei olnud 13. detsembri hommikuks avaldatud.",
+          "why": "Kui paus jõustub ja pooled sellest kinni peavad, võib see anda tsiviilelanikele mõne rahulikuma päeva. Püsiv rahulepe eeldaks aga eraldi kokkuleppeid, muu hulgas selles, kuidas välistada sõjategevuse taasalustamine.",
+          "detail": "Trump nimetas võimalike pausidena 31. detsembrit kuni 2. jaanuarini ja 6.–8. jaanuari. 24.–26. detsembri pausi üle käis tema sõnul veel arutelu. Kiievi ametlik teade kinnitab toetust ettepanekule, kuid selles ei ole avaldatud poolte ühiselt heaks kiidetud tingimusi ega järelevalve korda.\n\nSõjavangide vahetust arutati samade kontaktide käigus, kuid see on relvarahust eraldi toiming. Ukraina presidendi kantselei teatas 11. detsembril, et vahetuseks tuleb veel samme kooskõlastada. 13. detsembri hommikuks ei olnud kavandatud vahetuse toimumist sõltumatult kinnitatud.",
+          "sources": [
+            {
+              "name": "ERR: Trumpi avaldus",
+              "url": "https://www.err.ee/1610222551/trumpi-vaitel-noustus-putin-puhadeaegse-relvarahuga"
+            },
+            {
+              "name": "Ukraina presidendi kantselei: kõne Costaga",
+              "url": "https://www.president.gov.ua/news/volodimir-zelenskij-obgovoriv-z-antoniu-koshtoyu-prioriteti-107801"
+            },
+            {
+              "name": "Ukraina presidendi kantselei: kõne USA-ga",
+              "url": "https://www.president.gov.ua/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Eesti töötuse määr tõusis kvartaliga EL-is kõige rohkem",
+          "summary": "Eurostati 11. detsembri võrdluses tõusis Eesti töötuse määr 2026. aasta teise kvartali 6,2 protsendilt kolmandas kvartalis 7,5 protsendini. See 1,3 protsendipunkti suurune kasv oli EL-i suurim selles hooajaliselt korrigeeritud võrdluses.",
+          "why": "Kõige kiirem kasv ei tähenda, et Eestis oleks EL-i kõrgeim töötuse määr. Ka osalise ajaga töötav inimene, kes tahaks ja saaks rohkem tunde teha, ei ole statistikas töötu, kuigi tal jääb soovitud tööst puudu.",
+          "detail": "EL-i keskmine töötuse määr liikus samal ajal 5,9 protsendilt 6,0 protsendini. Hooajaline korrigeerimine vähendab selliste korrapäraste kõikumiste mõju nagu suvetöö algus ja lõpp. Töötuse määr näitab töötute osakaalu tööjõust, mitte kõigist elanikest.\n\nEurostat avaldab ka laiema näitaja, mis hõlmab muu hulgas rohkem tunde soovivaid ja selleks valmis osalise ajaga töötajaid ning osa inimesi, kes jäävad töötuse määratlusest välja. See näitaja tõusis Eestis 1,6 protsendipunkti. Andmed näitavad muutuse ulatust, kuid ei ütle iseenesest, miks see toimus.",
+          "sources": [
+            {
+              "name": "Eurostat: töötuse ja hõive kvartalivõrdlus",
+              "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=EU_labour_market_-_quarterly_statistics&oldid=725939"
+            },
+            {
+              "name": "Eurostat: 11. detsembri andmeülevaade",
+              "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261211-4"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Tervisekassa tahab laiendada perearsti ja eriarsti e-konsultatsioone",
+          "summary": "Tervisekassa soovib, et perearstid küsiksid enne eriarstile suunamist senisest sagedamini digitaalselt eriarsti nõu. Enne laiendamist tahab kassa hinnata, kuidas see mõjutab ooteaega ning kas haiglad jõuavad päringutele vastata.",
+          "why": "Kui eriarsti nõust piisab, saab patsient jätkata ravi perearsti juures ega pea eraldi vastuvõttu ootama. Kui eriarstidel ei ole aga aega päringutele vastata või vajalikke uuringuid teha, ei vähenda uus suunamisviis iseenesest järjekorda.",
+          "detail": "E-konsultatsioon ei ole patsiendi videovisiit. Perearst edastab eriarstile tervisemure ja asjakohased andmed. Eriarst võib anda perearstile juhised või võtta patsiendi ise ravile. Tervisekassa 2026. aasta seniste andmete järgi piirdus ligi kolmandikul e-konsultatsioonidest vastus suunavale arstile antud edasiste juhistega.\n\nÕigusliku aluse laiendamiseks mõeldud eelnõu läbis Riigikogus 16. septembril esimese lugemise. See ei tähenda, et kõigil erialadel oleks juba kohustus enne visiiti e-konsultatsioon teha. Riigikontroll on soovitanud enne laiendamist hinnata vastamisvõimekust, uuringute kättesaadavust ja infovahetust erialade kaupa.",
+          "sources": [
+            {
+              "name": "ERR: Tervisekassa plaan",
+              "url": "https://www.err.ee/1610220739/tervisekassa-plaanib-laiendada-e-konsultatsiooni-kasutamist-eriarstiabile-suunamisel"
+            },
+            {
+              "name": "Tervisekassa: kuidas e-konsultatsioon töötab",
+              "url": "https://tervisekassa.ee/tervisekassa/e-tervise-tooted/suunamised/e-konsultatsioon"
+            },
+            {
+              "name": "Riigikogu: eelnõu esimene lugemine",
+              "url": "https://www.riigikogu.ee/pressiteated/riigikogu-arutas-kuut-eelnou-ja-kuulas-ara-kultuuriministri-ettekande/"
+            },
+            {
+              "name": "Riigikontroll: tervishoiu ülevaade",
+              "url": "https://riigikontroll.ee/sites/default/files/documents/2026-11/KA_80179_tervishoid%20surve%20all%20%E2%80%93%20suutlikkus%20toime%20tulla_2026.pdf#page=37"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Presto peatab 15. detsembrist Pärnu–Narva bussi",
+          "summary": "Presto peatab 15. detsembrist liini Rv935 teenindamise. Ära jäävad senised väljumised Pärnust kell 10.15 ja Narvast kell 9.35.",
+          "why": "Muudatus puudutab ka Eesti-siseseid sõite, näiteks Pärnust Paidesse või Narvast Pärnusse. Reisijal tasub kontrollida oma kuupäeva sõiduplaani ja arvestada võimaliku ümberistumisega.",
+          "detail": "Liini ametlik nimi on Pärnu–Peterburi–Pärnu, kuid Presto nimetatud väljumised teenindasid ka Eesti-sisest teekonda. Peatus.ee liinikirjes on näiteks Paide bussijaam. Vedaja põhjendab muudatust 20. novembri valitsuse otsusega peatada Eesti ja Venemaa maanteepiiri ületamine 1. detsembril. Bussiliikluse peatamine algab sellest kaks nädalat hiljem.\n\nPresto ei ole teatanud liini taastamise kuupäeva. Vedaja teade ei kinnita ka asendavat otsebussi. Vanem liinikirje aitab näha seniseid peatusi, kuid sõidu planeerimisel tuleb vaadata valitud kuupäeva ühendusi.",
+          "sources": [
+            {
+              "name": "Presto: teade liini peatamisest",
+              "url": "https://presto.ee/ticket/bussiliinid/"
+            },
+            {
+              "name": "Valitsus: piiriületuse peatamise otsus",
+              "url": "https://valitsus.ee/uudised/valitsus-peatab-eesti-vene-maanteepiiri-uletamise"
+            },
+            {
+              "name": "Peatus.ee: reisi planeerimine",
+              "url": "https://www.peatus.ee/"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Belgia peaminister astus eelarvetüli tõttu tagasi",
+          "summary": "Belgia peaminister Bart De Wever esitas 12. detsembril valitsuse tagasiastumisavalduse, sest viis koalitsioonierakonda ei jõudnud 2027. aasta eelarves kokkuleppele. Kuningas Philippe võttis avalduse vastu ja palus senisel valitsusel jooksvaid asju edasi ajada.",
+          "why": "Tagasiastumine ei tähenda automaatselt uusi valimisi ega avalike teenuste seiskumist. Belgial tuleb leida viis, kuidas lahendada eelarvetüli ja moodustada valitsus, millel oleks parlamendis piisav toetus.",
+          "detail": "De Wever asus ametisse 2025. aasta veebruaris. Reutersi järgi taotles ta eelarvekõnelustel ligikaudu kümne miljardi euro suuruseid kärpeid. Ta oli proovinud tagasi astuda juba 2026. aasta novembris, kuid tookord keeldus kuningas lahkumisavaldust vastu võtmast ja palus kõnelustega jätkata.\n\nErinevalt novembrist jätkab valitsus nüüd ajutiselt jooksvate ülesannetega, mitte senise koalitsiooni täie mandaadiga. See ei lahenda vaidlust 2027. aasta eelarve üle. Erakorralisi valimisi ei olnud 13. detsembri hommikuks välja kuulutatud.",
+          "sources": [
+            {
+              "name": "ERR: Belgia eelarvetüli",
+              "url": "https://www.err.ee/1610223199/belgia-valitsus-lagunes-eelarvetuli-tottu"
+            },
+            {
+              "name": "Reuters: koalitsioonikõnelused",
+              "url": "https://theprint.in/world/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat/3124961/"
+            },
+            {
+              "name": "AP: kuningakoja kinnitus",
+              "url": "https://apnews.com/article/7387c2c0395712eb8b83150719cc2684"
+            }
+          ]
+        },
+        {
+          "category": "Muu",
+          "title": "Doktoritöö näitab baltisakslaste elu Eestis mitmekesisemana",
+          "summary": "Ajaloolane Heidi Rifk võrdles sõdadevahelise Eesti baltisakslaste mälestusi rahvaloenduste ja arhiiviandmetega. Uurimus näitab, et 1919. aasta maareformi järel mõisa kaotanud aadliku kogemus ei kirjelda kogu kogukonda.",
+          "why": "Mälestused annavad väärtusliku vaate ühe inimese elule, aga kõigi inimeste kohta nende põhjal järeldusi teha ei saa. Rahvaloenduste ja muude dokumentidega võrdlemine aitab näha, millised muutused puudutasid laiemat rühma ja millised peamiselt üht ühiskonnakihti.",
+          "detail": "Rifk kaitses 7. detsembril Tallinna Ülikoolis väitekirja aastate 1919–1939 kohta. Ta kasutas muu hulgas nelja rahvaloenduse andmeid, saksa kultuuromavalitsuse arhiivi ja 1936. aasta maaloendust. Mõisnikele tõi maareform kaasa suuri kaotusi, ent linnas töötanud õpetajate, käsitööliste ja ettevõtjate väljavaated sõltusid muu hulgas nende ametist ja vanusest.\n\nKohaliku näite toob eraldi ajaloolane Kaido Laurits: Pärnu saksa kool võeti avalikku koolivõrku 1. augustil 1928 koos mitme teise linna saksa kooliga. See on kooli staatuse muutumise, mitte selle asutamise kuupäev.",
+          "sources": [
+            {
+              "name": "ERR Novaator: Rifki uurimus",
+              "url": "https://novaator.err.ee/1610222065/doktoritoo-aadli-malestused-maalisid-eesti-baltisakslastest-uhekulgse-pildi"
+            },
+            {
+              "name": "Tallinna Ülikool: doktoritöö tulemused",
+              "url": "https://www.tlu.ee/taxonomy/term/2685/uudised/doktoritoo-baltisakslaste-elu-eesti-vabariigis-polnud-uksnes-allakaigu"
+            },
+            {
+              "name": "Tuna: saksa koolivõrk, lk 49",
+              "url": "https://www.ra.ee/wp-content/uploads/2017/02/LauritsKaido_Saksa_kultuuromavalitsuste_TUNA2006_3.pdf#page=7"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "stories": [
         {
