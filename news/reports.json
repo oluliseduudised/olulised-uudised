@@ -1,6 +1,113 @@
 {
   "reports": [
     {
+      "date": "2026-12-18",
+      "stories": [
+        {
+          "category": "Majandus",
+          "title": "Euroopa Keskpank tõstis baasintresse veerand protsendipunkti",
+          "summary": "Euroopa Keskpank otsustas 17. detsembril tõsta kõiki kolme baasintressi 0,25 protsendipunkti. Pankade hoiustamise intressimäär tõuseb 23. detsembrist 2,75 protsendini.",
+          "why": "Kõrgemad intressid muudavad rahastamise üldiselt kallimaks ja aitavad hinnasurvet pidurdada. Eesti eluasemelaenu kuumakse ei muutu selle otsusega kohe: Euriboriga seotud laenul sõltub muutus Euribori tasemest ja lepingus määratud ümberarvutuse päevast.",
+          "detail": "Keskpanga hinnangul on märtsis alanud energiahindade šokk kestnud oodatust kauem. Otsusega püütakse piirata kallima energia kandumist teiste kaupade ja teenuste hindadesse. Keskpanga värske prognoosi järgi on euroala keskmine hinnatõus nii 2026. kui ka 2027. aastal 3,1 protsenti, kuid pank ei lubanud ette järgmist intressimuutust.\n\nEurostati lõplikel andmetel aeglustus euroala aastane hinnatõus novembris 4,0 protsendilt 3,7 protsendile. Eestis kiirenes sama võrreldava indeksi järgi hinnatõus 3,6 protsendilt 4,3 protsendile. Euroala novembrinäit ja keskpanga aastaprognoos mõõdavad eri ajavahemikke.",
+          "sources": [
+            {
+              "name": "Euroopa Keskpanga otsus",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+            },
+            {
+              "name": "Eurostat",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Valitsus kinnitas 2027. aasta alampalgaks 997 eurot",
+          "summary": "Valitsus kinnitas 17. detsembril, et 1. jaanuarist 2027 on täistööaja töötasu alammäär 997 eurot kuus. Minimaalne tunnitasu on 5,93 eurot.",
+          "why": "Uus määr seab tööandjale alampiiri, millest vähem ei tohi täistööaja eest maksta. See on brutotasu, mitte kättesaadav summa, ega tähenda kõigile üle alammäära teenijatele automaatset palgatõusu.",
+          "detail": "Valitsuse otsus põhineb Eesti Ametiühingute Keskliidu ja Eesti Tööandjate Keskliidu novembris sõlmitud kokkuleppel. Tööandjate ja töötajate esindajad leppisid määra kokku ning valitsus kehtestas selle üle Eesti.\n\nERR-i vahendatud maksuameti andmetel teenis 2026. aastal alampalka umbes kolm protsenti täistööajaga töötajatest ja alammäärale lähedast tasu 4,2 protsenti. Üleriigiline alammäär ei ole sama mis riigikoolide õpetajate eraldi kollektiivleppes kinnitatud palgapiir.",
+          "sources": [
+            {
+              "name": "Majandus- ja Kommunikatsiooniministeerium",
+              "url": "https://mkm.ee/uudised/tootasu-alammaar-touseb-jaanuarist-997-euroni"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610227372/valitsus-kinnitas-alampalga-tousu-997-euroni"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "EL võttis vastu 22. Venemaa-vastase sanktsioonipaketi",
+          "summary": "Euroopa Liidu nõukogu võttis 17. detsembril ametlikult vastu 22. Venemaa-vastase sanktsioonipaketi. Majandussanktsioonide kehtivust pikendati 2029. aasta detsembri lõpuni.",
+          "why": "Pikem kehtivusaeg vähendab vajadust majanduspiiranguid iga poole aasta järel uuesti pikendada. Sanktsioonide mõju Venemaa sõja rahastamisele sõltub sellest, kui järjekindlalt neid rakendatakse ja rikkumisi tõkestatakse.",
+          "detail": "Välisministrid andsid paketile 14. detsembril poliitilise heakskiidu, kuid sellele järgnes ametlik menetlus. Nõukogu teatel lisati sanktsiooninimekirjadesse 163 uut kirjet ning piirangud puudutavad muu hulgas finants- ja energiasektorit.\n\nPakett hõlmab viisakeeldu Venemaa praegustele ja endistele sõjategevuses osalenud võitlejatele. See ei ole üldine viisakeeld kõigile Venemaa kodanikele. Nõukogu sidus meetmed eesmärgiga survestada Venemaad lõpetama agressioonisõda Ukraina vastu.",
+          "sources": [
+            {
+              "name": "EL-i nõukogu otsus",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf/"
+            },
+            {
+              "name": "ERR: varasem poliitiline heakskiit",
+              "url": "https://www.err.ee/1610224177/el-i-valisministrid-andsid-heakskiidu-uuele-moskva-vastaste-sanktsioonide-paketile"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Estonian Cell peatab Kundas puitmassi tootmise",
+          "summary": "Estonian Cell teatas 16. detsembril, et peatab 2027. aasta esimeses kvartalis Kunda tehases puitmassi tootmise määramata ajaks. Koondamisteate saab ligi 60 töötajat.",
+          "why": "Tootmise peatumine mõjutab peale tehase töötajate ka ettevõtte tarnijaid ja kaubavedu. Tehase seadmed ja load jäävad alles, kuid see ei tähenda, et tootmise taastamiseks on otsus või ajakava olemas.",
+          "detail": "Ettevõte põhjendas otsust elektri kõrge lõpphinna ja tihenenud konkurentsiga maailma puitmassiturul. ERR-i andmetel oli ettevõtte 2025. aasta puhaskahjum 14,7 miljonit eurot. Kunda tehas alustas tootmist 2006. aastal ja on varem kõrge elektrihinna tõttu teinud ajutisi pause.\n\nVäiksem meeskond jääb seadmeid ja rajatisi korras hoidma ning keskkonna- ja ohutusnõuete täitmist tagama. Ettevõte lubas täita olemasolevad tellimused ja teha koondatavate töötajate toetamiseks koostööd Töötukassaga.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610225908/estonian-cell-lopetab-kundas-puitmassi-tootmise"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Kaugkütjad taotlevad kõrgemaid soojuse piirhindu",
+          "summary": "Kaugkütteettevõtted taotlevad kõrgemaid soojuse piirhindu, põhjendades seda hakkpuidu kallinemisega. Konkurentsiamet kontrollib taotluste põhjendatust ega ole nende põhjal üldist hinnatõusu kinnitanud.",
+          "why": "Piirhind on ülempiir, mitte kõigi kodude uus soojahind. Tarbija arve sõltub kohalikus võrgus kehtivast hinnast ja sellest, kui palju soojust hoone kasutab.",
+          "detail": "Konkurentsiamet küsib lisateavet nii soojatootjatelt kui ka hakkpuidu müüjatelt ja vahendajatelt. Ameti ülesanne pole üksnes kulude arvutust üle kontrollida, vaid ka hinnata, kas küsitud kulu on põhjendatud. Kaugkütteettevõtjate esindaja hinnangul teeb talvine suur tarbimine menetluse ajastuse oluliseks.\n\nAmeti andmetel peab soojusettevõtja kooskõlastatud piirhinna oma võrgupiirkonnas avalikustama vähemalt kuu enne selle jõustumist. Ettevõtja võib müüa soojust ka kooskõlastatud piirhinnast odavamalt.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610227585/konkurentsiamet-kontrollib-soojuse-piirhinna-tousu-pohjendatust"
+            },
+            {
+              "name": "Konkurentsiamet: soojuse piirhinnad",
+              "url": "https://www.konkurentsiamet.ee/energia-ja-reguleeritud-turud/soojus/kooskolastatud-hinnad"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Vabaühendused ja väiksemad korteriühistud saavad taotleda kriisivalmiduse toetust",
+          "summary": "Kodanikuühiskonna Sihtkapital avas 17. detsembril kogukonnafondi taotlusvooru. Nõuetele vastavad vabaühendused ja väiksemad korteriühistud saavad 1. veebruarini 2027 taotleda kuni 50 000 eurot projekti kohta.",
+          "why": "Toetus aitab kohalikel elanikel kriisiks koos valmistuda, näiteks arendada kohta, kust katkestuse ajal abi saab. Raha ei anta automaatselt: taotlusele on vaja lisada kriisiplaan ja omavalitsuse kirjalik põhjendatud arvamus.",
+          "detail": "Taotlusvoor on mõeldud tingimustele vastavatele ühingutele, mitte eraisikutele. Korteriühistu puhul on üheks tingimuseks, et hoone suletud netopind ei ületa 1200 ruutmeetrit. Omafinantseering ei ole nõutud. Taotlus tuleb esitada Kultuuriministeeriumi taotluste infosüsteemis.\n\nVarasemas voorus sai Pärnu Vabakonna Maja oma kerksuskeskuse ja avaliku varjumiskoha projektiks 17 218,14 eurot. See on näide eelmise vooru rahastusest, mitte uus toetusotsus ega Pärnu Liiva tänava näidisvarjumiskoha rahastus.",
+          "sources": [
+            {
+              "name": "KÜSK: taotlusvoor",
+              "url": "https://kysk.ee/taotlejale/toetused-vabauhendustele/taotlusvoorud/kof27/"
+            },
+            {
+              "name": "Pärnu linn",
+              "url": "https://www.parnu.ee/uudised/kogukondade-kriisivalmiduse-tugevdamiseks-saab-taotleda-toetust"
+            },
+            {
+              "name": "KÜSK: toetuste ajalugu",
+              "url": "https://kysk.ee/toetuste-ajalugu/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "stories": [
         {
