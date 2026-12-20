@@ -1,6 +1,117 @@
 {
   "reports": [
     {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "category": "Eesti",
+          "title": "Balti riigid kuulutasid Rail Baltica regionaalrongide hanke uuesti välja",
+          "summary": "Eesti Elron, Läti Vivi ja Leedu LTG Link alustasid Rail Baltica elektriliste regionaalrongide ostmiseks uut ühishanget. Uue hankega on võimalik soetada kuni 20 rongi; esialgsete pakkumuste tähtaeg on 18. jaanuar 2027.",
+          "why": "Raudtee ehitus ja reisirongide ost peavad edenema koos: valmis rööbastest üksi ei piisa, et kohalikud reisid saaksid alata. Ühishange aitab kolmel riigil tellida samal raudteel kasutatavaid ronge koos, ent ei määra veel sõiduplaane ega liini avamispäeva.",
+          "detail": "Märtsis 2026 käivitatud eelmine hange ei andnud tulemust. Elroni sõnul arvestab uus hange nii rongitootjate tagasiside kui ka raudtee valmimise uuendatud ajakavaga. Seekord saab hankija pärast esialgseid pakkumusi tootjatega tingimuste üle läbi rääkida ja alles seejärel küsida lõplikke pakkumusi.\n\nElroni teatel kavandatakse Eestile kuni seitse, Lätile kuni viis ja Leedule kuni kaheksa regionaalrongi. Taristuminister Kuldar Leisi sõnul on eesmärk käivitada Tallinna ja Pärnu vaheline liiklus hiljemalt 2032. aastal; see on plaan, mitte kinnitatud sõiduplaan. Tingimustes on muu hulgas vähemalt 200 istekohta ning ruum ratastoolidele ja jalgratastele. Need on soovitud omadused hankes, mitte juba ostetud rongide kirjeldus.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://news.err.ee/1610229649/baltics-relaunch-joint-procurement-for-regional-rail-baltica-trains"
+            },
+            {
+              "name": "Elron",
+              "url": "https://elron.ee/elronist/uudised/kuulutati-valja-rail-baltica-regionaalrongide-uuendatud-hange"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Töötukassa hinnangul napib eriarste kõigis maakondades",
+          "summary": "Töötukassa värske tööjõuvajaduse baromeetri järgi napib kõigis 15 maakonnas eriarste ning 12 maakonnas perearste ja psühholooge. ERRi kajastatud ülevaade näitab, et samal ajal on mõne kontori- ja IT-ameti puhul tööotsijaid töökohtadest rohkem.",
+          "why": "Üldine töötuse näitaja ei ütle, kas konkreetses maakonnas leidub piisavalt arste, õpetajaid või teisi spetsialiste. Tööjõupuudus võib piirata teenuste kättesaadavust ka siis, kui samas piirkonnas otsib tööd palju muu ettevalmistusega inimesi.",
+          "detail": "Baromeeter vaatab tööturu olukorda ameti ja piirkonna kaupa. Kui ühes maakonnas ei leita piisavalt eriarste, ei lahenda seda kohe teise valdkonna töötajate ülejääk: väljaõpe võtab aega ja vaba töökoht ei pruugi asuda seal, kus inimesed elavad.\n\nÕpetajate andmeid tuleb tõlgendada teisiti kui vabade ametikohtade nimekirja. Haridusministeeriumi esindaja selgitas ERRile, et hinnang kajastab suuresti ka juba töötavaid inimesi, kes ei vasta kvalifikatsiooninõuetele. See on erinev olukorrast, kus klassil pole üldse õpetajat.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610229079/eesti-tooturg-on-ebauhtlane-nii-geograafiliselt-kui-valdkonniti"
+            },
+            {
+              "name": "ERR: ingliskeelne ülevaade",
+              "url": "https://news.err.ee/1610229601/estonia-s-workforce-gaps-uneven-across-sectors-and-regions"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Ukraina soovib kolme pühaderahu asemel katkematut relvarahu",
+          "summary": "Ukraina president Volodõmõr Zelenski ütles 18. detsembril, et Kiiev toetab katkematut relvarahu 24. detsembrist 8. jaanuarini. See oleks laiem kui varem teatatud kolm eraldi pühadeaegset pausi; Venemaa nõusolekut nende ühendamiseks ei olnud kinnitatud.",
+          "why": "Pauside ühendamine kataks ka nende vahele jäävad päevad, mis annaks tsiviilelanikele pikema hingamisaja, kui mõlemad pooled kokkulepet täidaksid. Katkematu relvarahu ei oleks aga iseenesest rahulepe ega lahendaks vaidlusi territooriumi või Ukraina julgeoleku üle.",
+          "detail": "14. detsembril ütles Zelenski, et saavutatud on kokkulepe kolmeks eraldi perioodiks: jõuludeks, aastavahetuseks ja õigeusu jõuludeks. Nelja päeva pärast rääkis ta USA presidendiga arutatud võimalusest hoida paus katkematuna ning pikendada seda ka pärast 8. jaanuari. Pikendamine on ettepanek, mitte jõustunud kokkulepe.\n\nZelenski pakkus ka välja, et USA vahendatud kõnelusi võiks pärast pühi jätkata Abu Dhabis, kus kolme riigi delegatsioonid kohtusid juba novembris. Uue vooru toimumiseks oleks vaja osalejate kokkulepet; kindlat kuupäeva ei ole teatatud.",
+          "sources": [
+            {
+              "name": "Ukraina presidendi kantselei: varasem kokkulepe",
+              "url": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"
+            },
+            {
+              "name": "Hromadske: 18. detsembri ettepanek",
+              "url": "https://hromadske.ua/en/amp/society/276199-ukraine-backs-december-24-january-8-ceasefire-proposes-new-peace-talks-after-holidays"
+            },
+            {
+              "name": "Anadolu",
+              "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year/4164141"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Osa ettevõtteid jätkab kestlikkusaruannetega ka pärast kohustuse vähenemist",
+          "summary": "Riigikogu 16. detsembril vastu võetud muudatus kitsendab kestlikkusaruande kohustust väga suurtele ettevõtetele. ERR kirjutas 19. detsembril, et osa kohustusest vabanevaid ettevõtteid kavatseb aruandlust jätkata.",
+          "why": "Väiksem kohustus võib vähendada andmete kogumise ja kontrollimise kulu. Teisalt võib ühesuguse metoodikaga keskkonna- ja sotsiaalnäitajaid olla vähem, mistõttu investoritel või klientidel on raskem ettevõtteid võrrelda.",
+          "detail": "Kestlikkusaruanne annab teavet näiteks ettevõtte keskkonnamõju ja töötajatega seotud näitajate kohta. Seadusemuudatus võtab Eesti õigusse üle ELi direktiivi. Uued põhilävendid on üle 450 miljoni euro aastast müügitulu ja keskmiselt üle tuhande töötaja; mõlemad peavad olema ületatud. Riigikogu materjalides hinnatakse, et kohustus jääb Eestis umbes kümnele ettevõttele või kontsernile.\n\nKohustusest vabanemine ei keela andmeid koguda ega avaldada. ERR tõi näiteks Tallinna Vee, kes on selliseid aruandeid varem koostanud ning näeb kestlikkusandmetes väärtust ka ettevõtte enda jaoks. Vabatahtliku aruande koostamisel on võimalik kasutada väiksematele ettevõtetele mõeldud standardit.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610228908/osa-ettevotted-teeb-kestlikkusaruandeid-ka-parast-kohustuse-kadumist"
+            },
+            {
+              "name": "Riigikogu",
+              "url": "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-uheksa-seadust/"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Jaapani valitsus kiitis heaks uue julgeolekustrateegia",
+          "summary": "Jaapani valitsus kinnitas 18. detsembril kolm uuendatud julgeoleku- ja kaitsedokumenti. Valitsuse hinnangul peab Jaapan olema senisest paremini valmis pikaajaliseks kriisiks, kuid välisministri sõnul jääb riigi ametlik kaitsepoliitika endiselt kaitseotstarbeliseks.",
+          "why": "Jaapani otsused mõjutavad seda, kuidas Ida-Aasia riigid hindavad piirkonna jõudude tasakaalu ja koostööd USAga. Strateegia näitab valitsuse suunda, kuid selle ulatus selgub alles eelarvetest ja rakendusotsustest.",
+          "detail": "Valitsus uuendas korraga riiklikku julgeolekustrateegiat, kaitsestrateegiat ja kaitse arendamise programmi. Tokio põhjendab muutusi muu hulgas Hiina mõju kasvuga ning Venemaa Ukraina-vastasest sõjast tehtud järeldustega. Dokumentide järgi on valitsuse jaoks tähtis ka tööstuse suutlikkus pikaajalise kriisi ajal.\n\nVälisminister Toshimitsu Motegi rõhutas, et Jaapan ei loobu pärast Teist maailmasõda kujunenud kaitseotstarbelisest põhijoonest. Strateegiadokumentide heakskiitmine ei tähenda üksikute kulude või projektide automaatset kinnitamist.",
+          "sources": [
+            {
+              "name": "Jaapani välisministeerium",
+              "url": "https://www.mofa.go.jp/fp/nsp/pageite_000001_01999.html"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/21a2c3c076ff168d44835b94b8f86406"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Riigikohus: korteri sundmüügi nõue on viimane abinõu",
+          "summary": "Riigikohus selgitas 18. detsembril avaldatud teates, et korteriühistu saab nõuda omanikult korteri müümist üksnes raske rikkumise korral ja siis, kui leebem tõhus abinõu ei aita. Kohtu käsitletud remondivaidluses jäi ühistu nõue rahuldamata.",
+          "why": "Korteriühistu peab saama kaitsta ühist maja ja teisi elanikke, kuid kodu kaotamine ei tohi olla karistus igasuguse rikkumise eest. Otsus aitab eristada olukordi, kus tuleb nõuda kahju heastamist, nendest, kus korteri müümise nõue võib olla põhjendatud.",
+          "detail": "16. detsembril avaldatud kohtulahend käsitles 2019. aastal tehtud omavolilist remonti, mis kohtu teatel kahjustas maja ühisosa. Puudused olid kõrvaldamata ja vaidlus kestis aastaid, kuid see ei muutnud ühekordset remonti korduvaks rikkumiseks. Kohus leidis, et olukorda saanuks lahendada omandiõigust vähem piiraval viisil, näiteks nõudes remondikahju hüvitamist.\n\nKohtu selgituse järgi tuleb omanikku enne müüginõude esitamist üldjuhul hoiatada ja anda talle võimalus rikkumine lõpetada. Nõude esitamise üle otsustab omanike üldkoosolek, mitte juhatus üksi.",
+          "sources": [
+            {
+              "name": "Riigikohus",
+              "url": "https://www.riigikohus.ee/et/uudised/riigikohus-korteri-voorandamise-noue-aarmuslik-lahendus"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610228842/riigikohus-korteri-voorandamise-noue-on-aarmuslik-lahendus"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "stories": [
         {
