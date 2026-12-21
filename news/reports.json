@@ -3085,6 +3085,105 @@
   ],
   "weeks": [
     {
+      "date": "2026-12-14",
+      "title": "Rail Baltica kaks sammu, ERRi rahastus ja Euroopa nädala otsused",
+      "stories": [
+        {
+          "category": "Majandus",
+          "title": "Euroopa Keskpank tõstis intresse, Eesti Pank ootab hinnatõusu kiirenemist",
+          "summary": "Euroopa Keskpank otsustas 17. detsembril tõsta baasintresse veerand protsendipunkti. Päev hiljem prognoosis Eesti Pank, et Eesti majandus kasvab 2027. aastal veidi üle 2%, kuid tarbijahinnad kerkivad keskmiselt 3,8%.",
+          "why": "Intressitõus võib muuta uued laenud kallimaks ning mõjutada ka olemasolevate muutuva intressiga laenude kuumakseid. Kui igapäevakulud samal ajal kasvavad, võib peredel jääda muuks vähem raha isegi siis, kui majanduses tervikuna toodetakse varasemast rohkem.",
+          "detail": "Eurostati 17. detsembri andmetel aeglustus euroala aastane hinnatõus novembris 3,7 protsendini. Samas võrreldavas arvestuses ulatus Eesti hinnatõus 4,3 protsendini. Euroopa Keskpank teeb otsuse kogu euroala, mitte ühe riigi järgi. Pankade keskpangas hoitavate hoiuste intressimäär tõuseb 23. detsembrist 2,75 protsendini; see ei ole kodulaenu intressimäär.\n\nEesti Panga prognoos on eraldi hinnang Eesti majandusele ja hindadele. Keskpank ootab 2026. aasta majanduskasvuks 2,6% ning näeb võimalust vähendada eelarvepuudujääki. Senise eelarvepoliitika jätkudes võiks panga hinnangul 2029. aastal kuluda riigivõla intressideks 535 miljonit eurot. See on tingimuslik prognoos, mitte määratud kulu.",
+          "sources": [
+            {
+              "name": "Euroopa Keskpank",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+            },
+            {
+              "name": "Eurostat",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap"
+            },
+            {
+              "name": "Eesti Pank",
+              "url": "https://www.eestipank.ee/press/prognoos-majanduskasvu-periood-annab-voimaluse-eelarvepuudujaaki-vahendada-18122026"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Rail Baltica sai killustikulepingu, Balti riigid avasid uuesti rongihanke",
+          "summary": "Rail Baltica Eesti lõigu tarvis sõlmiti 15. detsembril raudteekillustiku tarneleping. Kolm päeva hiljem kuulutasid Eesti, Läti ja Leedu reisirongioperaatorid uuesti välja kuni 20 regionaalrongi ühishanke.",
+          "why": "Kohalik rongiliiklus vajab nii valmis taristut kui ka sellele sobivaid ronge. Taristuminister seadis Tallinna–Pärnu liikluse sihiks 2032. aasta: kohalik ühendus ei peaks selle plaani järgi ootama kogu rahvusvahelise lõigu valmimist, kuid avamiskuupäeva pole kinnitatud.",
+          "detail": "15. detsembril sõlmitud raamleping võimaldab hankida ligikaudu 1,1 miljonit tonni killustikku kuni 40 miljoni euro eest. Killustikukiht liiprite all ja ümber aitab raudteel koormuse all paigal püsida. Tarneid kavandatakse alates 2027. aasta keskpaigast ning materjali on kavas töödelda Muugal.\n\n18. detsembril taasavatud rongihankes on Eestile ette nähtud kuni seitse rongi. Esialgseid pakkumusi oodatakse 18. jaanuarini 2027, seejärel saab ettevõtjatega enne lõplikke pakkumusi läbi rääkida. Erinevalt killustikust ei ole rongide ostulepingut veel sõlmitud.",
+          "sources": [
+            {
+              "name": "Rail Baltica",
+              "url": "https://www.railbaltica.org/et/news/rail-baltica-advances-consolidated-materials-procurement-with-new-ballast-supply-contract-in-estonia/"
+            },
+            {
+              "name": "Elron",
+              "url": "https://elron.ee/elronist/uudised/kuulutati-valja-rail-baltica-regionaalrongide-uuendatud-hange"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "EL avas Ukraina ja Moldovaga kõik liitumisläbirääkimiste valdkonnad",
+          "summary": "Euroopa Liidu juhid toetasid 16. detsembril Ukraina ja Moldova viimaste liitumisläbirääkimiste valdkondade avamist. 18. detsembril avati mõlema riigiga kaks viimast valdkonda, kuid liitumiskuupäeva ei ole kokku lepitud.",
+          "why": "Edenemist saab nüüd hinnata selle järgi, kas riikide reformid toimivad ja liikmesriigid loevad tingimused täidetuks, mitte pelgalt avatud valdkondade arvu järgi. Läbirääkimiste edenemine ja sõja ajal antav rahaline abi on eri otsused: üks ei taga teist.",
+          "detail": "Nädala alguses oli mõlema riigiga avatud neli valdkonda kuuest. Liitumiskonverentsidel lisandusid transporti, energiat ja keskkonda hõlmav valdkond ning põllumajandust, toiduohutust ja regionaalpoliitikat koondav valdkond. Nende üheksa peatüki avamine ei tähenda, et normid juba vastaksid ELi nõuetele või et peatükid oleks suletud.\n\nValdkondade avamise kõrval kutsusid ELi juhid 16. detsembril liikmesriike üles suurendama kahepoolset abi Ukrainale. Nad tervitasid väljamakseid olemasolevast 90 miljardi euro suurusest toetuslaenust; see polnud otsus uue samas suuruses laenu kohta.",
+          "sources": [
+            {
+              "name": "Euroopa Ülemkogu: 16. detsembri tulemused",
+              "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+            },
+            {
+              "name": "ELi nõukogu: liitumiskonverentside tulemus",
+              "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Ringhäälingu sajandal aastal muutis Riigikogu ERRi rahastamise korda",
+          "summary": "Riigikogu võttis 16. detsembril vastu rahvusringhäälingu seaduse muudatused, mis näevad ette nelja-aastased rahastamislepped. 18. detsembril möödus sada aastat Eesti regulaarse ringhäälingu algusest.",
+          "why": "Mitmeks aastaks ette kokku lepitud rahastus aitab planeerida saateid, töötajaid ja tehnikat pikema aja peale kui üks eelarveaasta. Selle tegelik mõju sõltub siiski leppe tingimustest: seadusemuudatus ei määra veel, kui palju raha ERR igal aastal saab.",
+          "detail": "Esimene rahastamislepe tuleb sõlmida 2027. aasta sügisel aastateks 2028–2031. Raamistik näeb ette iga aasta toetuse summa kokkuleppimise. Muudatused käsitlevad ka seda, kuidas hinnata ERRi uute teenuste mõju teistele meediaväljaannetele; sajanda aastapäeva tähistamine ei olnud rahastamisleppe jõustumise hetk.\n\nKui regulaarsed raadiosaated algasid 18. detsembril 1926, kuulasid inimesed sama saadet otse-eetris. ERRi roll hõlmab nüüd ka teenuseid, mida saab kuulata või vaadata endale sobival ajal. Seetõttu puudutab uuendatud raamistik nii traditsioonilist ringhäälingut kui ka avaliku meediateenuse mõju veebis.",
+          "sources": [
+            {
+              "name": "Riigikogu",
+              "url": "https://www.riigikogu.ee/pressiteated/riigikogu-kiitis-heaks-eesti-rahvusringhaalingu-seaduse-muudatused/"
+            },
+            {
+              "name": "Kultuuriministeerium",
+              "url": "https://kul.ee/uudised/ringhaalingu-juubeli-eel-kinnitas-riigikogu-erri-uuendatud-seaduse"
+            },
+            {
+              "name": "ERR: ringhäälingu algus",
+              "url": "https://www.err.ee/1610229133/sada-aastat-tagasi-alustas-eesti-raadio-vaga-lihtsates-oludes"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "ELi Venemaa-sanktsioonid jõudsid poliitilisest heakskiidust vastuvõtmiseni",
+          "summary": "ELi välisministrid toetasid 14. detsembril poliitiliselt Venemaa-vastast 22. sanktsioonipaketti. Euroopa Liidu nõukogu võttis paketi ametlikult vastu 17. detsembril ja pikendas majandussanktsioone 2029. aasta detsembri lõpuni.",
+          "why": "Pikem kehtivusaeg aitab ettevõtetel ette näha, millised piirangud nende tehingutele jäävad. Sanktsioonide tegelik mõju sõltub aga ka järelevalvest: kui raha või kaupa saab liigutada vahendajate kaudu, ei pruugi piirang soovitud mõju avaldada.",
+          "detail": "Ministrite 14. detsembri poliitiline heakskiit näitas, et liikmesriigid on põhimõtteliselt kokku leppinud. Alles pärast kirjaliku menetluse läbimist tehti ametlik otsus. Pakett lisas sanktsiooninimekirja 163 isikut ja üksust ning suunab osa piiranguist Venemaa finantsvõrgustike ja tuluallikate vastu.\n\nPiirangud ei tähenda kõigile Vene kodanikele ühesugust viisakeeldu. Paketi üks osa puudutab Venemaa sõjategevuses osalenud inimesi. Meetmed kehtestati eraldi otsusena ega tõenda, et sõja lõpetamise tingimustes oleks vahepeal kokku lepitud.",
+          "sources": [
+            {
+              "name": "ERR: poliitiline heakskiit",
+              "url": "https://www.err.ee/1610224177/el-i-valisministrid-andsid-heakskiidu-uuele-moskva-vastaste-sanktsioonide-paketile"
+            },
+            {
+              "name": "ELi nõukogu: vastuvõetud pakett",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "title": "Riigieelarve võeti vastu, Eesti 200 loobus valimistest ja Ukraina toetas pühaderahu",
       "stories": [
