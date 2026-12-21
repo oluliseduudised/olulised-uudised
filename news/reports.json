@@ -1,6 +1,113 @@
 {
   "reports": [
     {
+      "date": "2026-12-21",
+      "stories": [
+        {
+          "category": "Eesti",
+          "title": "Tallinna haiglad valisid 24-tunnistest vahetustest loobumiseks erineva tee",
+          "summary": "Põhja-Eesti Regionaalhaigla jääb plaani juurde lõpetada 1. jaanuarist 2027 õdede ja hooldajate 24-tunnised vahetused enamikus üksustes. Lääne-Tallinna Keskhaigla leevendas 1. veebruariks kavandatud üleminekut ega ole määranud kõigi pikkade vahetuste lõpptähtaega.",
+          "why": "Lühem töövahetus ei tähenda lühemat haigla lahtiolekut: ööpäevaringse abi tagavad üksteist asendavad töötajad. Muudatuse mõju sõltub sellest, kas haigla suudab graafikud katta nii, et töötajad saavad puhata ja patsiendid saavad vajalikku abi.",
+          "detail": "Regionaalhaigla põhjendab muudatust töötajate väsimuse vähendamise ja patsiendiohutusega. Suur osa üksusi oli haigla teatel varemgi üle läinud 12-tunnistele või lühematele vahetustele. Pikad vahetused jäävad esialgu alles kiirabis ja verekeskuses. Tegu on haiglate töökorralduse, mitte üleriigilise keeluga.\n\nERRi andmetel otsustas Regionaalhaiglas kümme töötajat lahkuda ja üheksa vähendas koormust. Haigla õendusjuhi sõnul olid õdede ja hooldajate töökohad kajastuse ajal siiski täidetud. Õdede liit on juhtinud tähelepanu, et graafiku muutus võib mõjutada ka sõidukulusid ja mitmel kohal töötamist. Kumbki pool ei ole veel näidanud, milline on muudatuse tegelik mõju patsiendiohutusele pärast üleminekut.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610229742/perh-jai-24-tunnistest-valvetest-loobumise-otsusele-kindlaks"
+            },
+            {
+              "name": "Regionaalhaigla",
+              "url": "https://regionaalhaigla.ee/uudised/patsient-vajab-abi-24-tundi-oopaevas-mitte-24-tundi-jarjest-tootavat-ode"
+            },
+            {
+              "name": "Eesti Õdede Liit",
+              "url": "https://www.ena.ee/24-tundi-jarjest-valvel/"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Mitu erakonda soovib anda elatisvõlgade sissenõudmise riigile",
+          "summary": "ERRi 19. detsembri ülevaate järgi soovib mitu erakonda, et riik võtaks suurema rolli lastele maksmata elatise sissenõudmisel. ERRi vahendatud hinnangu järgi ulatub kogunenud elatisvõlg umbes 140 miljoni euroni. Erakondade ettepanekud ei ole veel seadusemuudatus.",
+          "why": "Kui määratud raha ei laeku, peab last kasvatav vanem katma lapse igapäevakulud ikkagi. Riigi suurem roll võiks muuta laekumise perele kindlamaks, kuid riigile jääks küsimus, kuidas nõuda võlg tagasi ka inimeselt, kellel pole nähtavat sissetulekut või vara.",
+          "detail": "Elatis on vanema panus lapse ülalpidamisse. Kui vanem seda ei maksa, saab riik teatud tingimustel maksta lapsele kuni 200 eurot kuus elatisabi. See ei tähenda, et riik maksaks alati välja kogu summa, mis lapsele on määratud.\n\nIsamaa pakkus ERRile kirjeldatud lahendusena, et riik maksaks määratud elatise ise ja nõuaks selle hiljem vanemalt sisse. Parempoolsed toetasid sarnast lähenemist; Keskerakond rõhutas ka seda, et elatise suurus peaks arvestama vanema sissetulekut. Lahtised on muu hulgas riigi ettemakse suurus ja see, milline asutus võla sisse nõuaks.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610229727/mitu-erakonda-leiab-et-riik-peaks-elatisvola-sissenoudmise-enda-kanda-votma"
+            },
+            {
+              "name": "Sotsiaalkindlustusamet",
+              "url": "https://sotsiaalkindlustusamet.ee/perehuvitised-ja-muud-toetused/elatisabi"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Prantsusmaa 2027. aasta eelarve läbis parlamendi pärast umbusalduste nurjumist",
+          "summary": "Prantsuse rahvusassamblee lükkas 18. detsembril tagasi kaks umbusaldusavaldust, mille valitsuse eelarvemenetlus kaasa tõi. Põhiseaduse erikorra järgi loeti 2027. aasta eelarve eelnõu seejärel vastuvõetuks.",
+          "why": "Kui valitsus seob eelarve oma ametisse jäämisega, ei piisa vastastel eelarve kritiseerimisest: selle peatamiseks peavad nad kokku saama enamuse valitsuse umbusaldamiseks. Vastu võetud eelarve annab kuludele raami, kuid ei taga, et kavandatud maksutulu või puudujäägi eesmärk täitub.",
+          "detail": "Peaminister Sébastien Lecornu kasutas põhiseaduse artikli 49 lõiget 3, mis võimaldab lugeda eelnõu vastuvõetuks ilma tavapärase lõpphääletuseta, kui parlament valitsust ei umbusalda. Valitsus sidus oma vastutuse eelnõuga 16. detsembril ja kaks lõppvooru umbusaldusavaldust ei saanud vajalikku toetust.\n\nReutersi järgi tahab valitsus vähendada kogu valitsemissektori puudujääki 2026. aastaks prognoositud 5,4 protsendilt 5 protsendile SKPst 2027. aastal. See on eesmärk, mitte juba toimunud muutus: tulemus sõltub muu hulgas majanduskasvust ja riigi tuludest.",
+          "sources": [
+            {
+              "name": "Prantsuse rahvusassamblee",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-seance"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.marketscreener.com/news/france-passes-2027-budget-macron-s-last-ahead-of-presidential-vote-ce7850d2da81fe23"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Eesti-siseses rändes võidavad elanikke eelkõige linnalähedased vallad",
+          "summary": "ERR teatas 20. detsembril Statistikaameti andmetele tuginedes, et noori toovad suurematesse linnadesse õppimis- ja töövõimalused, samal ajal kui paljud lastega pered liiguvad keskustest väljapoole. Eesti-sisese rände netotulemus oli 2025. aastal linnalistes asustuspiirkondades ligi 3200 elaniku võrra negatiivne.",
+          "why": "Linnalähedasse valda kolimine võib kasvatada nõudlust lasteaedade, koolide ja ühistranspordi järele, isegi kui pere töökohad jäävad linna. See ei tähenda, et kõigi maapiirkondade elanike arv kasvaks: linnalähedase valla ja kaugema küla olukord võib olla väga erinev.",
+          "detail": "Tallinnast kolis 2025. aastal mujale Eestisse üle 2100 inimese rohkem, kui sealt Tallinna juurde tuli. See on siserände saldo: see ei hõlma välismaalt saabumist, välismaale lahkumist, sünde ega surmasid. Seetõttu ei saa selle arvu põhjal üksinda öelda, kui palju Tallinna rahvaarv kokku muutus.\n\nRahvastikuteadlane Tiit Tammaru selgitas ERRile, et osa linlasi kasutab maakodu aasta ringi, kuigi ei koli sinna püsivalt. Kaugemates külades mõjutavad elanike arvu jätkuvalt ka vananemine ja suremus. Maaelu elavnemine mõnes kohas ei tähenda seega, et sama toimuks igas maakonnas.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610230072/noored-kolivad-linnadesse-lastega-pered-aga-uha-enam-maale"
+            },
+            {
+              "name": "Statistikaamet",
+              "url": "https://stat.ee/et/avasta-statistikat/valdkonnad/rahvastik/ranne"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "ÜRO hinnangul napib Gazas talviseks varjualuse abiks raha",
+          "summary": "ÜRO humanitaarabi koordineerijate 17. detsembri ülevaate järgi on Gaza erakorralise talvise varjualuse abi rahastamisest puudu ligi 144 miljonit dollarit. Associated Press kajastas 20. detsembril, kuidas külm seab jätkuvalt ohtu ajutistes varjualustes elavad pered.",
+          "why": "Sellest, et kaubavedu taastub, ei piisa kõigi perede kaitsmiseks ilmastiku eest: kaupa peab olema võimalik ka osta või abina kohale toimetada. Talveabi vajadust näitab seetõttu paremini see, kui paljud pered saavad kuiva ja ilmastikukindla peavarju, mitte üksnes see, mitu veokit alale siseneb.",
+          "detail": "ÜRO 17. detsembri aruanne viitab novembri hinnangule, mille järgi kuluks talvisele erakorralisele varjualuse abile kokku 283,2 miljonit dollarit ja puudu on 143,7 miljonit. See puudujääk käib ühe abivaldkonna, mitte kogu Gaza humanitaarabi kohta.\n\nSama raporti järgi kasvas kommertsveokite arv oktoobri 1849-lt novembri 3441-ni. Kommertsveos ei ole sama mis tasuta humanitaarabi ning kasv ei näita, et kõige kehvemas olukorras pered on saanud vajalikud katted, tekid või muud vahendid. Värskem AP kajastus tõi esile külma tagajärjed neile, kelle peavari ei kaitse piisavalt.",
+          "sources": [
+            {
+              "name": "ÜRO humanitaarabi koordineerimise büroo",
+              "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Tallinna korteriostud koonduvad üha enam järelturule",
+          "summary": "ERRi 20. detsembri kajastuse järgi olid 2026. aastal vähem kui kümnendik Tallinnas ostetud korteritest uued, viie aasta eest oli nende osakaal umbes 30%. Turul tegutsejad toovad ühe põhjusena välja uute kodude kõrge hinna.",
+          "why": "Väiksem uute korterite osakaal ei tähenda, et inimesed enam kodusid ei osta: nad valivad sagedamini varasema omaniku käest ostetava korteri. Kui uute korterite müük jääb pikemalt nõrgaks, võivad arendajad projekte edasi lükata, mis omakorda mõjutab tulevast pakkumist.",
+          "detail": "Osakaal näitab uute korterite osa kõigist ostetud korteritest, mitte nende arvu ega hinda üksinda. ERRile rääkinud turuosalised seostasid muutust nii uusarenduste hinna kui ostjate maksevõimega. Kasutatud kodu võib olla ostes odavam, kuid ostuhind ei kirjelda veel võimalikke remondi- või energiakulusid.\n\nERRile hinnangu andnud eksperdid ei oota 2027. aastaks uute ja kasutatud korterite müügisuhte järsku muutust. See on turuosaliste prognoos, mitte kindel tulemus; tegelikud tehingud sõltuvad muu hulgas hindadest ja laenutingimustest.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610230192/uute-korterite-korge-hind-suunab-ostjaid-uha-enam-jarelturule"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "stories": [
         {
