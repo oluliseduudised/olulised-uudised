@@ -1,6 +1,84 @@
 {
   "reports": [
     {
+      "date": "2026-12-25",
+      "stories": [
+        {
+          "category": "Maailm",
+          "title": "Ukraina ja Venemaa süüdistasid teineteist jõuluvaherahu rikkumises",
+          "summary": "Ukraina ja Venemaa teatasid 24. detsembril teineteise väidetavatest vaherahurikkumistest. Ukraina president Volodõmõr Zelenskõi ütles samal ajal, et Venemaa polnud pausi algusest saadik korraldanud kaugrünnakuid.",
+          "why": "Vaherahu mõju võib piirkonniti erineda: linnades võib õhurünnakute vaibumine anda elanikele hingamisruumi ka siis, kui rindel jätkub tulevahetus. Pikema pausi väljavaate hindamiseks tuleb eristada osapoolte väiteid sõltumatult kinnitatud sündmustest.",
+          "detail": "Associated Pressi teatel esitasid mõlemad pooled väiteid tulevahetuse jätkumise kohta. Zelenskõi eristas rindel toimuvat olukorrast kaugemal: tema sõnul oli paljudes piirkondades vaiksem, kuigi Ukraina teatas lahingute jätkumisest. Väiteid kõigi rikkumiste kohta ei olnud sõltumatult kontrollitud.\n\nUkraina ja mitu Euroopa liidrit kutsusid üles pidama 8. jaanuarini järjest kestvat vaherahu. See erineks senisest kolmest eraldi 48-tunnisest pausist. Venemaa nõustumist pikema katkematu vaherahuga ei olnud 24. detsembri seisuga kinnitatud.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482"
+            },
+            {
+              "name": "Ukraina president",
+              "url": "https://www.president.gov.ua/en/news/kozhnu-godinu-tishi-u-vijni-mi-vikoristayemo-dlya-zahistu-zh-107953"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "USA ja Hiina pikendasid kaubandusrahu juulini",
+          "summary": "Hiina kaubandusministeerium kinnitas 24. detsembril, et USA ja Hiina pikendavad ajutist kaubanduskokkulepet kuue kuu võrra, 10. juulini 2027. See ei lahenda nende erimeelsusi kõrgtehnoloogia ekspordipiirangute üle.",
+          "why": "Ettevõtted saavad järgmise poole aasta tellimusi kavandada väiksema järsu tollitõusu riskiga. Ajutine kokkulepe ei anna siiski kindlust, millistel tingimustel saab pärast juulit kaubelda.",
+          "detail": "Pikendus hoiab jõus senise ajutise korra, mis pidi muidu lõppema 10. jaanuaril 2027. Reutersi teatel puudutab see nii osa lisatolle kui ka Hiinast pärit tööstusele oluliste mineraalide tarneid. See ei tähenda kõigi tollide kaotamist.\n\nEraldi vaidlus käib USA piirangute üle, mis puudutavad Hiina ligipääsu võimsatele tehisarukiipidele. Kaubanduspausi pikendamine ei tähenda, et pooled leppisid kokku ka nende piirangute tühistamises.",
+          "sources": [
+            {
+              "name": "Hiina kaubandusministeerium",
+              "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.taiwannews.com.tw/news/6492615"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Lennundusarutelus tõi taristuminister esile 19 uut liini",
+          "summary": "Taristuminister Kuldar Leis tõi Eesti lennunduskava kaitseks välja, et 2025. ja 2026. aastal avati Tallinnast kokku 19 uut lennuliini. See on avamiste arv, mitte kinnitus, et regulaarsete sihtkohtade arv kasvas sama palju.",
+          "why": "Lennuliini väärtus sõltub peale sihtkoha ka lennusagedusest, hooajast ja edasilennu võimalustest. Kui riik mõnd ühendust toetab, on oluline hinnata, kas see teenindab püsivat vajadust ka pärast soodustuse lõppu.",
+          "detail": "ERR-i 25. detsembri loos vastas minister endise Euroopa Komisjoni transpordijuhi Henrik Hololei kriitikale, et Eestil puudub toimiv lennundusstrateegia. Leisi sõnul oli Tallinnast võimalik lennata 42 sihtkohta ning 2026. aasta esimese 11 kuuga teenindas lennujaam 3,54 miljonit reisijat. Riigi eesmärk on jõuda 2030. aasta lõpuks vähemalt 60 regulaarse sihtkoha ja viie miljoni reisijani.\n\nTallinna lennujaama juhatuse liige Eero Pärgmäe leidis, et enne tuleks otsustada, milliseid ühendusi reisijad ja ettevõtted tegelikult vajavad ning milliste püsimiseks on vaja riigi tuge. Uue liini avamine ei ütle veel, kui sageli lennud toimuvad ega kas need jätkuvad aasta ringi.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610232859/leis-ja-pargmae-19-uut-lennuliini-toestab-et-eesti-lennunduskava-toimib"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Tallinnas ja Tartus kuulutati välja jõulurahu",
+          "summary": "Tallinnas ja Tartus kuulutati 24. detsembril raekoja platsil välja traditsiooniline jõulurahu. Tallinnas luges läkituse ette linnapea Peeter Raudsepp.",
+          "why": "Linnade jõulurahu on sümboolne üleskutse, mitte õiguslik korraldus. See näitab, kuidas sajanditevanune avalik tava saab püsida ka siis, kui selle algne ühiskondlik taust on muutunud.",
+          "detail": "ERR-i järgi ulatub jõulurahu väljakuulutamise tava Rootsi kuninganna Kristiina valitsusaega 17. sajandil. Tallinnas taastati tava 1993. aastal president Lennart Meri eestvõttel. Traditsioonis kestab jõulurahu kanutipäevani, 13. jaanuarini.\n\nTartus kõneles raekoja platsil praost Kristjan Luhamets. Ta tõi jõululoost esile peavarju otsimise ja soovis uueks aastaks head tahet. Tänapäeval on ettelugemine linnarahva ühine pühade alguse sündmus.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610233390/tallinnas-ja-tartus-kuulutati-valja-joulurahu"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "Kaupmehed kirjeldasid jõulumüügis erinevaid ostuharjumusi",
+          "summary": "ERR-i küsitletud kaupmeeste sõnul jäi palju kingioste ka 2026. aastal jõululaupäeva eelsetele päevadele. Kaubamaja esindaja kirjeldas kallimaid ja läbimõeldumaid oste, raamatupood tõi esile lauamängud ning mänguasjapood laste meediast pärit soove.",
+          "why": "Kallim ostukorv võib peegeldada nii hinnatõusu kui ka seda, et inimesed valivad teistsuguseid tooteid. Mõne poe kogemus ei näita, kumb muutus on üle Eesti suurem; selle hindamiseks on vaja laiemat jaemüügi statistikat.",
+          "detail": "Tallinna Kaubamaja juht Erkki Laugus täheldas suuremat ostuaktiivsust kui varasematel aastatel. Mänguasjamüüja tõi välja sotsiaalmeedia ja filmide mõju laste kingisoovidele ning Apollo esindaja sõnul olid populaarsed nii lauamängud kui ka raamatud.\n\nNeed on ettevõtete tähelepanekud eri kaubagruppide kohta, mitte esinduslik küsitlus. Näiteks ühe tootesarja kiire läbimüük ei näita üksi, kui palju kogu Eesti leibkonnad jõuludele kulutasid või kas osteti rohkem kaupu.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610233372/joulukinke-ostetakse-vahem-aga-ostud-on-kallimad"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "stories": [
         {
