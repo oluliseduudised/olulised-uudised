@@ -1,6 +1,92 @@
 {
   "reports": [
     {
+      "date": "2027-01-01",
+      "stories": [
+        {
+          "category": "Maailm",
+          "title": "Ukraina ja Venemaa lõpetasid vangivahetuse, kuid süüdistavad teineteist vaherahu rikkumises",
+          "summary": "Ukraina ja Venemaa vabastasid 31. detsembril kumbki veel 350 sõjavangi. Samal päeval teatasid mõlemad pooled, et vastaspool on aastavahetuse vaherahu rikkunud.",
+          "why": "Vangide tagasipöördumine on konkreetne tulemus, isegi kui lahinguid ei õnnestu täielikult peatada. Vaherahu järgmine proovikivi on see, kas paus pakub tsiviilelanikele tegelikku leevendust ja kas õnnestub kokku leppida uutes vangivahetustes.",
+          "detail": "Kahe päeva peale sai 30. ja 31. detsembril kummalgi poolel vabaks 700 sõjavangi ehk kokku 1400 inimest. Ukraina läbirääkija Davõd Arahhamija ütles Reutersile, et 7. jaanuariks on esialgne kokkulepe veel üheks vahetuseks. See ei tähenda, et vahetus on juba toimunud.\n\nUkraina võimud teatasid 31. detsembril rünnakutest ja tsiviilohvritest, Venemaa süüdistas omakorda Ukrainat. Vaherahu jälgiva USA Euroopa väejuhatuse teatel jätkus rinde lähedal kohati sõjategevus, kuid väejuhatus ei teatanud kaugrünnakutest. See on vaherahu piiratud vahehinnang, mitte kinnitus, et lahingud kõikjal lakkasid.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610237617/ukraina-peastaap-relvarahu-ajal-on-hukkunud-kolm-inimest"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://new.streetinsider.com/Reuters/Russia%2C%2BUkraine%2Bmark%2Bthe%2BNew%2BYear%2Bafter%2Btrading%2Baccusations%2Bof%2Bbreaking%2Btheir%2Btruce/27531807.html"
+            }
+          ]
+        },
+        {
+          "category": "Majandus",
+          "title": "ELis lõppes Vene veeldatud maagaasi vanade pikaajaliste lepingute erand",
+          "summary": "Alates 1. jaanuarist kehtib Euroopa Liidu Vene veeldatud maagaasi ehk LNG impordikeeld ka varem sõlmitud pikaajaliste tarnelepingute puhul. Torugaasi erandid lõpevad eraldi ajakava järgi.",
+          "why": "Keeld suunab seni Vene LNGd ostnud ettevõtteid leidma teisi tarnijaid. See vähendab sõltuvust Venemaast, kuid ei määra üksi gaasi hinda: oluline on ka see, kui palju gaasi maailmaturul saadaval on ja kui suur on talvine nõudlus.",
+          "detail": "LNG on jahutamise teel vedelaks muudetud maagaas, mida saab toru asemel vedada laevaga. ELi määrus keelas Vene LNG impordi järk-järgult. 1. jaanuaril lõppes üleminekuaeg nõuetele vastavatele pikaajalistele lepingutele, mis sõlmiti enne 17. juunit 2025.\n\nLühiajaliste LNG-lepingute erand oli lõppenud juba 25. aprillil 2026. Teatud vanade pikaajaliste torugaasilepingute puhul näeb määrus ette 30. septembri 2027 tähtaja ja võimaldab seda varustuskindluse tingimustel nihutada 1. novembrile. Seega ei katke 1. jaanuaril korraga kõik Vene gaasitarned Euroopa Liitu.",
+          "sources": [
+            {
+              "name": "ELi määrus (artikkel 4)",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0261"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1609874517/el-leppis-kokku-vene-gaasi-impordi-lopetamises-2027-aastal"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Meisterõpetajad soovivad palgalisa siduda koolis töötavate meisterõpetajate arvuga",
+          "summary": "Üheksa meisterõpetajat tegid haridusministeeriumile ettepaneku maksta kõrgema karjääriastme palgalisa koolidele vastavalt seal töötavate meisterõpetajate arvule. Ministeerium ei ole muudatust otsustanud ja kogub veel kogemusi uue karjäärimudeli rakendamisest.",
+          "why": "Vaidlus käib selle üle, kas kõrgema palga kulu peaks jääma koolipidaja jagada või tulema kindlamalt kaasa iga meisterõpetajaga. Kui mõnes koolis on kõrgeima karjääriastmega õpetajaid palju, mõjutab see valik nii kooli eelarvet kui ka võimalust kogenud õpetajaid hoida.",
+          "detail": "Ettepanek puudutab vahet õpetaja üldise alampalga ja meisterõpetaja 1,3-kordse alammäära vahel. Praegu eraldab riik tööjõukulude toetuse koolipidajale, mitte otse igale koolile. Ministeeriumi sõnul on kõrgemad alammäärad juba kohustuslikud ning palgaerinevusteks mõeldud rahastuse osakaal tõuseb 2027. aastal 22 protsendilt 23 protsendile.\n\nÕpetajad küsisid ka, kas kõrgem karjääriaste võib tähendada uusi ülesandeid senist koormust vähendamata. Ministeerium tõi võimaliku ülesandena välja kolleegide juhendamise, kuid ütles, et kõrgem kutsetase ei lisa ülesandeid automaatselt: direktor ja õpetaja peavad selles kokku leppima.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610237008/meisteropetajad-soovivad-oiglasemat-palga-ja-tookorraldust"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Eesti ja Läti jätkavad kahe piiriülese bussiühenduse rahastamist",
+          "summary": "Valga–Valka ja Pärnu–Ikla–Ainaži–Salacgrīva bussiühendused jätkuvad 2027. aastal ka pärast ELi katseprojekti lõppu. Piiriüleseid sõite rahastab esimesel poolaastal Eesti ja teisel Läti.",
+          "why": "Piiriäärse elaniku jaoks võib lähim haigla või sobiv ümberistumine asuda teisel pool riigipiiri. Aastane kokkulepe hoiab selle võimaluse alles, kuid püsiv teenus sõltub sellest, kas riigid lepivad kokku rahastamises ka alates 2028. aastast.",
+          "detail": "Läti transpordiministeeriumi hinnangul kulub mõlema ühenduse piiriülestele sõitudele 2027. aastal kokku 88 000 eurot. Katseperioodi esimese 14 kuuga tehti Ikla–Salacgrīva lõigul üle 13 400 ja Valga–Valka vahel üle 10 600 sõidu. Need arvud näitavad sõitude, mitte eri reisijate arvu.\n\nPärnumaal pikendati katse käigus osa Pärnu–Ikla väljumisi Läti poolele. Valgas pikendati linnaliine Valkasse, nii et sealt pääseb näiteks Valga haiglasse. Ametiasutused jätkavad aastase kokkuleppe vormistamist ja arutavad selle aja jooksul pikemaajalist lahendust.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610238076/eesti-ja-lati-rahastavad-uuel-aastal-kaht-ule-piiri-ulatuvat-bussiliini"
+            },
+            {
+              "name": "Läti transpordiministeerium",
+              "url": "https://www.sam.gov.lv/lv/jaunums/latvija-un-igaunija-vienojas-2027-gada-turpinat-parrobezu-autobusu-satiksmi"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Eesti välisesindused lõpetasid juhilubade väljastamise ja tõlketeenused",
+          "summary": "Alates 1. jaanuarist ei väljasta Eesti välisesindused enam Eesti juhilube ega paku seniseid tõlkimise ja tõlgete kinnitamise teenuseid. Konsulaarabi välismaal hädaolukorda sattunud inimestele jätkub.",
+          "why": "Muudatus puudutab eeskätt välismaal elavaid eestlasi, kes ajavad dokumentidega seotud asju. Kui aga reisil kaob juhiluba, ei pruugi Eesti juhtimisõiguse tõendist piisata: see ei ole asendusluba.",
+          "detail": "Muudatus hõlmab muu hulgas rahvusvahelisi juhilube ja duplikaate. Välisministeeriumi sõnul tuleb välismaale elama asudes üldjuhul arvestada elukohariigi juhiloareeglitega. Reisil kaotatud või varastatud loa puhul saab konsul endiselt tõendada, et inimesel on Eestis juhtimisõigus, kuid tõend üksi ei anna õigust välisriigis autot juhtida.\n\nAmetliku tõlke saab tellida vandetõlgilt või kasutada dokumendi vastuvõtja nõuetele vastavat välisriigi tõlget. Mõne kohapealse konsulaarteenuse riigilõiv muutus samuti, e-teenuste lõivud aga ei muutunud. Abi õnnetuse, raske haiguse või muu hädaolukorra korral jääb alles.",
+          "sources": [
+            {
+              "name": "Välisministeerium",
+              "url": "https://www.vm.ee/konsulaarmuudatused2027"
+            },
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610232817/uuest-aastast-ei-saa-eesti-valisesindustest-enam-juhilube-ega-tolketeenuseid"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "stories": [
         {
