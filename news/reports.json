@@ -1,6 +1,88 @@
 {
   "reports": [
     {
+      "date": "2027-01-02",
+      "stories": [
+        {
+          "category": "Maailm",
+          "title": "USA ja Iisrael alustasid Iraani vastu uusi rünnakuid",
+          "summary": "USA ja Iisrael alustasid 2. jaanuaril Iraani vastu uut sõjalist operatsiooni. Iraan vastas rünnakuga Iisraeli vastu; esialgu ei olnud kahjude ulatus selge.",
+          "why": "Sõjategevuse laienemine võib häirida nii reisilende kui ka energia vedu Pärsia lahest. Edasi tasub jälgida, kas laevaliiklus Hormuzi väinas muutub ja kas vahendamiskõnelused saavad jätkuda.",
+          "detail": "Iraani riigimeedia teatas plahvatustest mitmes linnas, sealhulgas Teheranis. ERRi teatel sulges Iisrael õhuruumi ning reisilennud riiki ja riigist välja peatati. Iisrael põhjendas operatsiooni muu hulgas sooviga nõrgestada Iraani tuumaprogrammi; see on Iisraeli esitatud põhjendus, mitte tõend operatsiooni mõju kohta.\n\nUued rünnakud järgnesid mitmekuisele pausile ulatuslikumas sõjategevuses. Konflikt algas 2026. aasta veebruaris ja läbirääkimised ei olnud selleks ajaks sõda lõpetanud. Hormuzi väina kaudu liiguvad piirkonna nafta- ja gaasitarned, mistõttu võivad tõrked seal mõjutada ka riike, kes sõjas ei osale.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610238547/usa-ja-iisrael-alustasid-iraani-vastu-uusi-ohurunnakuid"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Eestis jõustus nõusolekupõhine seksuaalvägivalla käsitlus",
+          "summary": "1. jaanuaril jõustus karistusseadustiku muudatus, mille keskne küsimus on, kas inimene andis vaba ja selgelt väljendatud nõusoleku. Vägivalla kasutamine või abitusseisundi ärakasutamine ei ole enam vägistamise põhikoosseisu eeltingimus.",
+          "why": "Muudatus võimaldab käsitleda kuriteona ka juhtumeid, kus inimene ei olnud nõus, kuid vägivalda ei kasutatud. See ei muuda süütuse presumptsiooni: süüdistus peab endiselt tõendama kuriteo tunnused.",
+          "detail": "Riigikogu võttis muudatuse vastu 10. juunil 2026, kuid see hakkas kehtima 1. jaanuaril 2027. Seaduse järgi peab nõusolek olema teadlik ja vabatahtlik ning väljendatud enne tegu sõnadega või muul selgelt arusaadaval viisil. Kirjalikku kinnitust ei nõuta ning vaikimine või vastupanu puudumine ei ole nõusolek.\n\nNõusolek peab kehtima kogu teo ajal ja selle võib tagasi võtta. Vägivald või abitusseisundi ärakasutamine võib endiselt tähendada rangemat karistust. Justiits- ja Digiministeeriumi selgitus koondab ka info selle kohta, kust vajadusel abi saab.",
+          "sources": [
+            {
+              "name": "Justiits- ja Digiministeerium",
+              "url": "https://www.justdigi.ee/nousolek"
+            },
+            {
+              "name": "Riigikogu",
+              "url": "https://www.riigikogu.ee/tegevus/eelnoud/80b8df88-d87d-4116-98ae-2f2d4f806d28/karistusseadustiku-muutmise-seadus-nousolekupohine-seksuaalvagivalla-kasitlus-727-se/"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "Politsei registreeris 11 kuuga ligikaudu 23 miljonit eurot kelmusekahju",
+          "summary": "Politsei registreeris 2026. aasta jaanuarist novembrini 1822 telefoni- ja internetikelmust, mille kahju ulatus ligi 23 miljoni euroni. Aasta varem oli samal perioodil registreeritud kahju 32 miljonit eurot.",
+          "why": "Väiksem kogukahju ei tähenda, et risk on kadunud: mõni üksik väga suur juhtum mõjutab kogusummat märgatavalt. Kui helistaja väidab, et kontoga on kiire probleem, on turvalisem kõne lõpetada ja helistada ise panga ametlikul numbril.",
+          "detail": "Novembri seisuga oli mediaankahju 3350 eurot. See tähendab, et pooltel juhtudel jäi kahju sellest väiksemaks ja pooltel suuremaks. Suurim kuine kogukahju oli aprillis, mil 4,2 miljonist eurost moodustas ligi 1,7 miljonit ühe ettevõtte juhtum.\n\nPolitsei sai 2026. aasta esimese 11 kuu jooksul 830 teadet kõnekelmuste kohta, millega seostus 12 miljoni euro suurune kahju. Aasta varem registreeriti samal ajal 1122 kõnekelmuse juhtumit ja 16 miljonit eurot kahju. Need on politseile teada jõudnud juhtumid, mitte hinnang kõigile toimunud pettustele.",
+          "sources": [
+            {
+              "name": "ERR / Politsei- ja Piirivalveameti andmed",
+              "url": "https://www.err.ee/1610238349/kelmid-petsid-eesti-inimestelt-11-kuuga-valja-ligi-23-miljonit-eurot"
+            }
+          ]
+        },
+        {
+          "category": "Maailm",
+          "title": "Kreeka piirab alla 15-aastaste juurdepääsu sotsiaalmeediale",
+          "summary": "Kreekas hakkas 1. jaanuaril kehtima sotsiaalmeedia vanusepiirang, mis puudutab nii uusi kui ka olemasolevaid kontosid. Reegli täitmise eest vastutavad platvormid, mitte lapsed või lapsevanemad.",
+          "why": "Reegli tegelik mõju sõltub sellest, kui täpselt platvormid vanust tuvastavad. Jälgida tasub ka, kas vanusekontroll kaitseb laste privaatsust ega sulge ekslikult piirangule vastavate kasutajate kontosid.",
+          "detail": "Vanusepiiri arvestatakse sünniaasta järgi: 2027. aastal puudutab keeld 2013. aastal või hiljem sündinuid. Lapsevanema luba erandit ei anna. Piirang hõlmab näiteks Facebooki, Instagrami ja TikToki, kuid mitte erasõnumiteenuseid nagu WhatsApp ega haridusveebe.\n\nMeta ja TikTok on Kreeka valitsusele öelnud, et alustavad nõuetele mittevastavate kontode sulgemist jaanuaris ja loodavad lõpetada veebruari lõpuks. Esimest ülevaadet suletud kontodest oodatakse 15. jaanuaril. See on rakendamise ajakava, mitte kinnitus, et kõik sellised kontod on juba suletud.",
+          "sources": [
+            {
+              "name": "ERR",
+              "url": "https://www.err.ee/1610238436/kreeka-keelab-alla-15-aastastel-sotsiaalmeedia-kasutamise"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+            }
+          ]
+        },
+        {
+          "category": "Eesti",
+          "title": "SAISe ja e-koolikoti IT-tööd läksid Riigi Digikeskusele",
+          "summary": "1. jaanuaril alustas tööd Riigi Digikeskus, mis võttis üle haridusvaldkonna IT ülesanded. Õpilastele tuttavad teenused, nagu sisseastumiskeskkond SAIS ja õppematerjalide keskkond e-koolikott, jäävad kasutusse.",
+          "why": "Õpilase jaoks muutub see, kes teenust haldab ja arendab, mitte selle reformi tõttu sisseastumise tähtaeg või tingimused. Asutuste koondamise tulemust saab hinnata alles selle järgi, kas teenused püsivad töökindlad ja arendamine läheb lihtsamaks.",
+          "detail": "Riigi Digikeskus loodi Registrite ja Infosüsteemide Keskuse baasil. Haridusvaldkonnast kuuluvad selle töö hulka lisaks SAISele ja e-koolikotile ka Eesti hariduse infosüsteem ja haridusportaal. Keskkonna- ning regionaalvaldkonna IT üksused peaksid liituma eraldi, 1. veebruaril.\n\nSamal reformietapil liitus Riigi IT Keskus ehk RIT hoopis Riigi Infosüsteemi Ametiga. See on eraldi muudatus: RIA ja Riigi Digikeskus ei ole sama asutus. Riigi teatel jäävad senised digiteenused kasutusse.",
+          "sources": [
+            {
+              "name": "Riigi Infosüsteemi Amet",
+              "url": "https://www.ria.ee/uudised/digiriigi-reformi-jargmine-etapp-uuest-aastast-alustab-tood-riigi-digikeskus-ning-ria-ga"
+            },
+            {
+              "name": "Registrite ja Infosüsteemide Keskus",
+              "url": "https://www.rik.ee/en/node/302"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "stories": [
         {
